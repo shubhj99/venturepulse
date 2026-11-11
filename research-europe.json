@@ -1,0 +1,654 @@
+{
+  "researchedAt": "2026-11-11",
+  "period": {
+    "start": "2026-10-12",
+    "end": "2026-11-08"
+  },
+  "methodology": "Reported announcement dates; mixed finance, project debt and grants tagged separately. USD is source-reported only, no conversion performed. Country attribution follows headquarters/founding base in cited reporting. Coverage is a researched sample, not complete national totals.",
+  "records": [
+    {
+      "id": "research-netherlands-return",
+      "name": "Return",
+      "country": "Netherlands",
+      "sector": "Climate Tech",
+      "description": "Large-scale battery storage and flexibility services.",
+      "stage": "Portfolio financing",
+      "announcementDate": "2026-11-04",
+      "amount": 835000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "debt",
+      "fundingSource": {
+        "title": "Return announces €835M portfolio financing",
+        "url": "https://return.energy/news/return-secures-835-million-to-meet-growing-demand-for-energy-flexibility-in-germany"
+      },
+      "founders": [
+        {
+          "name": "Willem-Jan Schutte",
+          "role": "Founder and CEO",
+          "bio": "Renewable-energy entrepreneur; previously founded rooftop-solar company Sunrock.",
+          "sourceUrl": "https://fireround.dev/companies/return.energy"
+        },
+        {
+          "name": "Daniel Witvoet",
+          "role": "Founder and CFO",
+          "bio": "Background in renewable-energy investment and entrepreneurship.",
+          "sourceUrl": "https://fireround.dev/companies/return.energy"
+        }
+      ],
+      "notes": "Project/portfolio financing underwritten by Deutsche Bank and Rabobank, not VC equity. Founder status/background is secondary-source reporting; current leadership corroborated at https://return.energy/about-us."
+    },
+    {
+      "id": "research-netherlands-braid",
+      "name": "Braid",
+      "country": "Netherlands",
+      "sector": "SaaS",
+      "description": "API infrastructure for branded SIM and eSIM connectivity.",
+      "stage": "Series A",
+      "announcementDate": "2026-10-29",
+      "amount": 38000000,
+      "currency": "USD",
+      "usdAmount": 38000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Braid raises $38M Series A",
+        "url": "https://www.startup.eu/investments/braid-38-m-series-a-10-2026"
+      },
+      "founders": [
+        {
+          "name": "Jignesh Dave",
+          "role": "Founder and CEO",
+          "bio": "Previously worked in banking and ran a mobile virtual network operator.",
+          "sourceUrl": "https://www.startup.eu/investments/braid-38-m-series-a-10-2026"
+        },
+        {
+          "name": "Vishal Dave",
+          "role": "Co-founder",
+          "bio": "Named among the founders of Braid in funding coverage.",
+          "sourceUrl": "https://www.livemint.com/companies/news/mobile-connectivity-startup-braid-raises-38-million-from-octopus-ventures-heres-how-it-plans-to-use-the-funding/amp-11793280746390.html"
+        },
+        {
+          "name": "Mitesh Popat",
+          "role": "Co-founder",
+          "bio": "Named among the founders of Braid in funding coverage.",
+          "sourceUrl": "https://www.livemint.com/companies/news/mobile-connectivity-startup-braid-raises-38-million-from-octopus-ventures-heres-how-it-plans-to-use-the-funding/amp-11793280746390.html"
+        }
+      ],
+      "notes": "Oct29 is funding coverage date; Oct28 coverage also exists, and partner release Nov2. All refer to the same round; count once."
+    },
+    {
+      "id": "research-netherlands-hardt-hyperloop",
+      "name": "Hardt Hyperloop",
+      "country": "Netherlands",
+      "sector": "Climate Tech",
+      "description": "Hyperloop systems for passenger and freight transport.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-11-03",
+      "amount": null,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "undisclosed",
+      "fundingSource": {
+        "title": "Hardt Hyperloop announces multi-million-euro investment",
+        "url": "https://www.hardt.global/press/strong-comeback-for-hardt-hyperloop-with-multi-million-euro-investment"
+      },
+      "founders": [
+        {
+          "name": "Tim Houter",
+          "role": "Co-founder",
+          "bio": "Co-founded the Dutch hyperloop technology developer.",
+          "sourceUrl": "https://www.hardt.global/press/strong-comeback-for-hardt-hyperloop-with-multi-million-euro-investment"
+        }
+      ],
+      "notes": "Exact amount undisclosed; company describes a multi-million-euro investment led by Green Rock with Perpetuum Ventures and Urban Impact Ventures. Funding supports continuing Hardt Group operations after one group company entered bankruptcy. Instrument specifics not stated. Exclude from disclosed-dollar totals. Founder list incomplete."
+    },
+    {
+      "id": "research-netherlands-indurex",
+      "name": "Indurex",
+      "country": "Netherlands",
+      "sector": "Cybersecurity",
+      "description": "AI-assisted security for industrial cyber-physical systems.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-10-22",
+      "amount": 7000000,
+      "currency": "EUR",
+      "usdAmount": 7840000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Indurex raises €7M (roughly $7.84M)",
+        "url": "https://www.securityweek.com/indurex-raises-8-million-to-expand-industrial-cybersecurity-platform//"
+      },
+      "founders": [
+        {
+          "name": "Jalal Bouhdada",
+          "role": "Founder and CEO",
+          "bio": "Previously founded Applied Risk, acquired by DNV in 2021.",
+          "sourceUrl": "https://www.securityweek.com/indurex-raises-8-million-to-expand-industrial-cybersecurity-platform//"
+        },
+        {
+          "name": "Maarten Oosterink",
+          "role": "Co-founder and COO",
+          "bio": "Co-founded Indurex; leads operations.",
+          "sourceUrl": "https://www.securityweek.com/indurex-raises-8-million-to-expand-industrial-cybersecurity-platform//"
+        }
+      ],
+      "notes": "Source-reported USD figure is approximate; round stage not named. Primary release mirrored at https://www.streetinsider.com/PRNewswire/Indurex%2BRaises%2B%E2%82%AC7%2BMillion%2Bto%2BBring%2BEngineering%2BIntelligence%2Bto%2BCritical%2BInfrastructure%2Band%2BIndustrial%2BOperations/27220086.html."
+    },
+    {
+      "id": "research-netherlands-photon-bridge",
+      "name": "Photon Bridge",
+      "country": "Netherlands",
+      "sector": "AI",
+      "description": "Laser sources for optical links in AI infrastructure.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-10-21",
+      "amount": 10000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Photon Bridge raises €10M",
+        "url": "https://www.photonbridge.com/news/photon-bridge-raises-%E2%82%AC10m-to-tackle-ai%E2%80%99s-emerging-laser-bottleneck"
+      },
+      "founders": [
+        {
+          "name": "Rui Santos",
+          "role": "Co-founder and CTO",
+          "bio": "Photonics specialist with experience at Smart Photonics and imec.",
+          "sourceUrl": "https://www.photonbridge.com/about"
+        },
+        {
+          "name": "Xaveer Leijtens",
+          "role": "Co-founder",
+          "bio": "Co-founded Photon Bridge with Rui Santos in Eindhoven in 2020.",
+          "sourceUrl": "https://www.photonbridge.com/about"
+        }
+      ],
+      "notes": "Previously Photon IP. Primary release does not name a round stage."
+    },
+    {
+      "id": "research-netherlands-huppa",
+      "name": "Huppa",
+      "country": "Netherlands",
+      "sector": "SaaS",
+      "description": "Management software for class-based gyms and studios.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-19",
+      "amount": 1000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Huppa raises €1M pre-seed",
+        "url": "https://www.startup.eu/investments/huppa-1-m-pre-seed-10-2026"
+      },
+      "founders": [
+        {
+          "name": "Sharief Mohamed",
+          "role": "Co-founder",
+          "bio": "Co-built the gym software business after experiencing existing fitness software.",
+          "sourceUrl": "https://sporttechventures.com/portfolio"
+        },
+        {
+          "name": "Gino Arendsz",
+          "role": "Co-founder",
+          "bio": "Co-built the platform drawing on experience with CrossFit operations.",
+          "sourceUrl": "https://sporttechventures.com/portfolio"
+        }
+      ],
+      "notes": "Investor portfolio corroborates founders and €1M October round. Some aggregators show earlier dates; Oct19 explicitly reported as announcement date."
+    },
+    {
+      "id": "research-netherlands-learned",
+      "name": "Learned",
+      "country": "Netherlands",
+      "sector": "SaaS",
+      "description": "Performance reviews, employee development and compensation software.",
+      "stage": "Growth financing",
+      "announcementDate": "2026-10-15",
+      "amount": 3000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "mixed",
+      "fundingSource": {
+        "title": "Utrecht-based Learned raises €3M",
+        "url": "https://www.vectrix.nl/en/news/4033/learned-raises-3-million/"
+      },
+      "founders": [
+        {
+          "name": "Rick Kuijf",
+          "role": "Co-founder and CEO",
+          "bio": "Founded Learned with his brothers in 2018 after encountering performance-review problems as a manager.",
+          "sourceUrl": "https://www.rabobank.nl/en/business/startups-and-scale-ups/articles/011525266-learned-fairer-evaluation-and-rewards-with-ai"
+        },
+        {
+          "name": "Paul Kuijf",
+          "role": "Co-founder",
+          "bio": "Co-founded Learned with brothers Rick and Joost in 2018.",
+          "sourceUrl": "https://www.rabobank.nl/en/business/startups-and-scale-ups/articles/011525266-learned-fairer-evaluation-and-rewards-with-ai"
+        },
+        {
+          "name": "Joost Kuijf",
+          "role": "Co-founder",
+          "bio": "Co-founded Learned with brothers Rick and Paul in 2018.",
+          "sourceUrl": "https://www.rabobank.nl/en/business/startups-and-scale-ups/articles/011525266-learned-fairer-evaluation-and-rewards-with-ai"
+        }
+      ],
+      "notes": "Earliest reviewed report is Oct15; secondary report Oct16 describes €2M Arches Capital plus €1M Rabobank growth capital. Instrument mix not fully disclosed; exclude from pure equity totals. https://www.dutchstartup.ai/en/news/learned-raises-3-million-to-fund-salary-transparency-and-european-growth"
+    },
+    {
+      "id": "research-netherlands-parkmundo",
+      "name": "ParkMundo",
+      "country": "Netherlands",
+      "sector": "SaaS",
+      "description": "Airport parking marketplace and B2B travel distribution.",
+      "stage": "Seed",
+      "announcementDate": "2026-10-13",
+      "amount": 2300000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "mixed",
+      "fundingSource": {
+        "title": "ParkMundo raises €2.3M",
+        "url": "https://www.vestbee.com/insights/articles/park-mundo-raises-2-3-m"
+      },
+      "founders": [
+        {
+          "name": "Jeroen van den Eerenbeemt",
+          "role": "Founder",
+          "bio": "Started the company in 2013 as Vliegen en Parkeren.",
+          "sourceUrl": "https://www.vestbee.com/insights/articles/park-mundo-raises-2-3-m"
+        },
+        {
+          "name": "Martijn Meeuws",
+          "role": "Co-founder and CEO",
+          "bio": "Joined shortly after formation and helped expand the airport-parking platform internationally.",
+          "sourceUrl": "https://www.vestbee.com/insights/articles/park-mundo-raises-2-3-m"
+        }
+      ],
+      "notes": "Angel investment alongside Rabobank financing; equity/debt split not disclosed. Exclude from pure equity totals."
+    },
+    {
+      "id": "research-netherlands-fltrd",
+      "name": "FLTRD",
+      "country": "Netherlands",
+      "sector": "Healthtech",
+      "description": "Barcode app identifying ultra-processed foods and alternatives.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-10-29",
+      "amount": 500000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "FLTRD raises over €500K",
+        "url": "https://justraised.io/rounds/1541"
+      },
+      "founders": [
+        {
+          "name": "Anke Kuik",
+          "role": "Co-founder and CEO",
+          "bio": "Co-leads the Dutch consumer food-scanning company.",
+          "sourceUrl": "https://www.fltrd.nl/team"
+        },
+        {
+          "name": "Laurens Janssen",
+          "role": "Co-founder and CTO",
+          "bio": "Technical co-founder of the Dutch food-scanning app.",
+          "sourceUrl": "https://www.fltrd.nl/team"
+        }
+      ],
+      "notes": "Amount is a disclosed lower bound (over €500K), not an exact round total. Aggregator links to Tech.eu and Dutch reporting dated Oct29. Other profiles incorrectly assign Finland/Belgium; official team and LinkedIn identify the Dutch company."
+    },
+    {
+      "id": "research-netherlands-gaslab",
+      "name": "GasLab",
+      "country": "Netherlands",
+      "sector": "AI",
+      "description": "Generative music with attribution and artist revenue sharing.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-16",
+      "amount": 1000000,
+      "currency": "USD",
+      "usdAmount": 1000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "GasLab launches with $1M pre-seed",
+        "url": "https://tech.eu/2026/10/16/dj-reinier-zonneveld-launches-ai-music-startup-gasLab-with-1m-pre-seed-funding"
+      },
+      "founders": [
+        {
+          "name": "Reinier Zonneveld",
+          "role": "Co-founder",
+          "bio": "DJ and producer who developed an earlier AI model using his own music catalogue.",
+          "sourceUrl": "https://tech.eu/2026/10/16/dj-reinier-zonneveld-launches-ai-music-startup-gasLab-with-1m-pre-seed-funding"
+        },
+        {
+          "name": "Cas Luuring",
+          "role": "Co-founder",
+          "bio": "Zonneveld’s long-term business partner; worked with him on machine learning for music.",
+          "sourceUrl": "https://tech.eu/2026/10/16/dj-reinier-zonneveld-launches-ai-music-startup-gasLab-with-1m-pre-seed-funding"
+        },
+        {
+          "name": "Thijs Emondts",
+          "role": "Co-founder",
+          "bio": "Former venture-capital partner and Uber general manager.",
+          "sourceUrl": "https://tech.eu/2026/10/16/dj-reinier-zonneveld-launches-ai-music-startup-gasLab-with-1m-pre-seed-funding"
+        }
+      ],
+      "notes": "Tech.eu funding report dated Oct16; some aggregators show Oct14 or Oct15. Report-date basis uses Oct16."
+    },
+    {
+      "id": "research-sweden-green-voltis",
+      "name": "Green Voltis",
+      "country": "Sweden",
+      "sector": "Climate Tech",
+      "description": "AI operations and trading for battery-storage assets.",
+      "stage": "Series A",
+      "announcementDate": "2026-11-05",
+      "amount": 13500000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Green Voltis raises €13.5M Series A",
+        "url": "https://www.greenvoltis.com/articles/green-voltis-raises-13-5-million-series-a"
+      },
+      "founders": [
+        {
+          "name": "Martin Kievit",
+          "role": "Co-founder and CEO",
+          "bio": "Leads the Stockholm energy-storage optimisation company.",
+          "sourceUrl": "https://www.greenvoltis.com/articles/green-voltis-raises-13-5-million-series-a"
+        }
+      ],
+      "notes": "Primary announcement names Lochpine Capital as sole investor. Other co-founders reported secondarily but not expanded here."
+    },
+    {
+      "id": "research-sweden-juritas",
+      "name": "Juritas",
+      "country": "Sweden",
+      "sector": "SaaS",
+      "description": "Contract and commitment intelligence after signature.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-11-04",
+      "amount": 1400000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Juritas raises €1.4M pre-seed",
+        "url": "https://www.startup.eu/investments/juritas-1-4-m-pre-seed-11-2026"
+      },
+      "founders": [
+        {
+          "name": "Michelle Cotter",
+          "role": "Founder and CEO",
+          "bio": "Previously worked at Dell, HubSpot, Revolut, Epidemic Sound and Legora.",
+          "sourceUrl": "https://blackwood.vc/portfolio/juritas"
+        }
+      ],
+      "notes": "Funding report dated Nov4; investor portfolio corroborates founder."
+    },
+    {
+      "id": "research-sweden-sortrace",
+      "name": "Sortrace",
+      "country": "Sweden",
+      "sector": "Climate Tech",
+      "description": "Camera-based AI analysis of household waste sorting.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-11-02",
+      "amount": 800000,
+      "currency": "USD",
+      "usdAmount": 800000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Sortrace raises $800K",
+        "url": "https://www.startup.eu/investments/sortrace-800-k-pre-seed-11-2026"
+      },
+      "founders": [
+        {
+          "name": "Rahel Surshi",
+          "role": "Co-founder and CEO",
+          "bio": "Co-founded the Stockholm waste-analytics company.",
+          "sourceUrl": "https://gorillacapital.fi/gorilla-capital-fund-iii-has-made-its-69th-investment-in-sortrace/"
+        },
+        {
+          "name": "Tomas Kjellstrand",
+          "role": "Co-founder",
+          "bio": "Co-founded Sortrace with Rahel Surshi.",
+          "sourceUrl": "https://gorillacapital.fi/gorilla-capital-fund-iii-has-made-its-69th-investment-in-sortrace/"
+        }
+      ],
+      "notes": "Investor announcement confirms investment on Nov2 but omits amount. Secondary coverage states approximately $800K/SEK8M. USD amount is reported approximation."
+    },
+    {
+      "id": "research-sweden-pixel-systems",
+      "name": "Pixel Systems",
+      "country": "Sweden",
+      "sector": "Cybersecurity",
+      "description": "Verification of AI-generated and manipulated digital media.",
+      "stage": "Seed",
+      "announcementDate": "2026-10-29",
+      "amount": 3100000,
+      "currency": "USD",
+      "usdAmount": 3100000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Pixel Systems raises $3.1M seed",
+        "url": "https://pixelsystems.com/news/pixel-systems-seed-round"
+      },
+      "founders": [
+        {
+          "name": "Robel Efrem",
+          "role": "Co-founder and CEO",
+          "bio": "Leads the digital-content verification company.",
+          "sourceUrl": "https://pixelsystems.com/news/pixel-systems-seed-round"
+        },
+        {
+          "name": "Philip Skogsberg",
+          "role": "Co-founder and CPO",
+          "bio": "Leads product at the content-verification startup.",
+          "sourceUrl": "https://pixelsystems.com/news/pixel-systems-seed-round"
+        }
+      ],
+      "notes": "Primary company release states $3.1M. Secondary trackers report €2.7M/$3M; use primary USD figure and count once."
+    },
+    {
+      "id": "research-sweden-legora",
+      "name": "Legora",
+      "country": "Sweden",
+      "sector": "AI",
+      "description": "Agentic software for legal professionals.",
+      "stage": "Series E",
+      "announcementDate": "2026-10-21",
+      "amount": 550000000,
+      "currency": "USD",
+      "usdAmount": 550000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Legora raises $550M Series E",
+        "url": "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"
+      },
+      "founders": [
+        {
+          "name": "Max Junestrand",
+          "role": "Co-founder and CEO",
+          "bio": "Software-engineering and business background; graduated from SSE in 2023.",
+          "sourceUrl": "https://www.hhs.se/community/alumni/highlighting-alumni/max-junestrand/"
+        },
+        {
+          "name": "Sigge Labor",
+          "role": "Co-founder",
+          "bio": "Early builder of the legal-AI product; former CTO, later president.",
+          "sourceUrl": "https://research.contrary.com/company/legora?tab=quick-facts"
+        },
+        {
+          "name": "August Erséus",
+          "role": "Co-founder",
+          "bio": "Worked on early legal-AI applications before co-founding Legora in 2023.",
+          "sourceUrl": "https://research.contrary.com/company/legora?tab=quick-facts"
+        }
+      ],
+      "notes": "Primary release is jointly datelined New York and Stockholm. Sweden attribution follows founding/engineering base; multi-HQ company, not exclusively Swedish."
+    },
+    {
+      "id": "research-sweden-vessla",
+      "name": "Vessla",
+      "country": "Sweden",
+      "sector": "PropTech",
+      "description": "AI agents connecting property-management workflows and systems.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-19",
+      "amount": 3300000,
+      "currency": "USD",
+      "usdAmount": 3300000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Vessla raises $3.3M pre-seed",
+        "url": "https://www.startup.eu/investments/vessla-3-3-m-pre-seed-10-2026"
+      },
+      "founders": [
+        {
+          "name": "Kasper Janehag",
+          "role": "Co-founder and CTO",
+          "bio": "Co-founded Vessla in 2026; leads technical development.",
+          "sourceUrl": "https://www.sesamers.com/startup/vessla/"
+        },
+        {
+          "name": "Orman Gazvini",
+          "role": "Co-founder and CEO",
+          "bio": "Co-founded the AI property-operations company with Kasper Janehag.",
+          "sourceUrl": "https://www.evertrace.ai/blog-post/vessla-3-3m-before-the-round"
+        }
+      ],
+      "notes": "Founder list may be incomplete; no biography beyond sourced roles is inferred."
+    },
+    {
+      "id": "research-sweden-miracly",
+      "name": "Miracly",
+      "country": "Sweden",
+      "sector": "AI",
+      "description": "Marketing automation and visibility in AI search.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-14",
+      "amount": 1800000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Miracly launches with €1.8M pre-seed",
+        "url": "https://tech.eu/2026/10/14/miracly-launches-with-eur18m-to-automate-ai-powered-marketing/"
+      },
+      "founders": [
+        {
+          "name": "Bjorn Bergstrom",
+          "role": "Co-founder",
+          "bio": "Co-founded the AI marketing platform developed by The Wild Ventures.",
+          "sourceUrl": "https://tech.eu/2026/10/14/miracly-launches-with-eur18m-to-automate-ai-powered-marketing/"
+        }
+      ],
+      "notes": "Company has offices in Sweden and Singapore; country attribution follows Stockholm funding coverage. Founder spelling follows source."
+    },
+    {
+      "id": "research-sweden-olsaro",
+      "name": "OlsAro",
+      "country": "Sweden",
+      "sector": "Biotech",
+      "description": "Climate-resilient cereal genetics and breeding platform.",
+      "stage": "Seed",
+      "announcementDate": "2026-10-14",
+      "amount": 5000000,
+      "currency": "EUR",
+      "usdAmount": 5500000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "OlsAro raises €5M ($5.5M) seed",
+        "url": "https://agfundernews.com/olsaro-raises-5-5m-seed-round-as-salt-tolerant-wheat-nears-market"
+      },
+      "founders": [
+        {
+          "name": "Olof Olsson",
+          "role": "Co-founder",
+          "bio": "Professor of molecular biology and OlsAro research director.",
+          "sourceUrl": "https://www.plantlink.se/story-of-success-olsaro-crop-biotech-ab/"
+        },
+        {
+          "name": "Henrik Aronsson",
+          "role": "Co-founder",
+          "bio": "Professor of plant molecular biology; co-founded OlsAro in 2013.",
+          "sourceUrl": "https://www.plantlink.se/story-of-success-olsaro-crop-biotech-ab/"
+        }
+      ],
+      "notes": "Source-reported USD equivalent is approximate. GU Ventures is also identified as an institutional founder."
+    },
+    {
+      "id": "research-sweden-matters",
+      "name": "Matters",
+      "country": "Sweden",
+      "sector": "Fintech",
+      "description": "AI-native personal finance and subscription banking platform.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-15",
+      "amount": 5000000,
+      "currency": "USD",
+      "usdAmount": 5000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Matters emerges from stealth with $5M pre-seed",
+        "url": "https://matters.inc/press/matters-raises-5m-pre-seed/"
+      },
+      "founders": [
+        {
+          "name": "Per Österström",
+          "role": "Founder and CEO",
+          "bio": "Previously founded Sambla Group, sold to Nordic Capital in 2021.",
+          "sourceUrl": "https://matters.inc/press/matters-raises-5m-pre-seed/"
+        }
+      ],
+      "notes": "Primary release says founded April2026 and based in Stockholm. Not the unrelated Matters Web3/social-media company."
+    },
+    {
+      "id": "research-sweden-mucolife-therapeutics",
+      "name": "MucoLife Therapeutics",
+      "country": "Sweden",
+      "sector": "Biotech",
+      "description": "Inhaled therapeutic development targeting airway mucus plugs.",
+      "stage": "Grant",
+      "announcementDate": "2026-11-06",
+      "amount": 1000000,
+      "currency": "SEK",
+      "usdAmount": null,
+      "fundingType": "grant",
+      "fundingSource": {
+        "title": "GU Ventures announces SEK1M Vinnova grant to MucoLife",
+        "url": "https://www.mynewsdesk.com/se/guventures/pressreleases/mucolife-therapeutics-faar-1-miljon-kronor-fraan-vinnova-foer-att-vidareutveckla-laekemedelskandidat-mot-kol-3476237"
+      },
+      "founders": [
+        {
+          "name": "Gunnar C. Hansson",
+          "role": "Co-founder",
+          "bio": "Mucin-biology researcher and professor with over forty years of research experience.",
+          "sourceUrl": "https://www.mynewsdesk.com/se/guventures/pressreleases/mucolife-therapeutics-faar-1-miljon-kronor-fraan-vinnova-foer-att-vidareutveckla-laekemedelskandidat-mot-kol-3476237"
+        },
+        {
+          "name": "Thaher Pelaseyed",
+          "role": "Co-founder",
+          "bio": "Researcher from the University of Gothenburg Mucin Biology Groups.",
+          "sourceUrl": "https://www.mynewsdesk.com/se/guventures/pressreleases/mucolife-therapeutics-faar-1-miljon-kronor-fraan-vinnova-foer-att-vidareutveckla-laekemedelskandidat-mot-kol-3476237"
+        }
+      ],
+      "notes": "Grant, not venture equity. Announcement Nov6; Vinnova project page last updated Oct27. Grant award date not independently established. Count by announcement date and exclude equity totals."
+    }
+  ],
+  "gaps": [
+    "Hardt exact funding amount is undisclosed; exclude from sums. Country still qualifies from separately disclosed rounds.",
+    "FLTRD amount is over €500K; amount field is disclosed lower bound.",
+    "Learned and ParkMundo contain bank/growth financing with undisclosed instrument split; classify mixed, exclude from equity-only totals.",
+    "Return €835M is portfolio/project finance, not VC equity.",
+    "MucoLife is a government grant; keep separate from venture investment.",
+    "Some founders have sourced role-only profiles rather than full professional biographies; founder lists may be incomplete.",
+    "Several aggregator dates differ from primary/earliest reviewed news; per-record notes explain choices.",
+    "National weekly totals require additional comprehensive capture beyond these selected 10 companies per country."
+  ]
+}
