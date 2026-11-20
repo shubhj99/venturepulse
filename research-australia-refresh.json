@@ -1,0 +1,391 @@
+{
+  "country": "Australia",
+  "researchedAt": "2026-11-21",
+  "windowStart": "2026-10-19",
+  "windowEnd": "2026-11-15",
+  "records": [
+    {
+      "id": "au-syncrowin-20261019",
+      "name": "Syncrowin",
+      "country": "Australia",
+      "sector": "AI",
+      "description": "Industrial operational intelligence for energy and manufacturing sites.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-19",
+      "amount": 3000000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Syncrowin raises oversubscribed A$3 million round",
+        "url": "https://syncrowin.com.au/news"
+      },
+      "founders": [
+        {
+          "name": "Aisshwarya Kansakaar",
+          "role": "Co-founder, Operations",
+          "bio": "Industrial operator with experience at sites in Australia and Japan; named 2025 Young Australian of the Year for Victoria.",
+          "sourceUrl": "https://syncrowin.com.au/about"
+        },
+        {
+          "name": "Jaideep Upadhyay",
+          "role": "Co-founder, Product",
+          "bio": "Mechanical engineer, patented inventor and author with international technology experience.",
+          "sourceUrl": "https://syncrowin.com.au/about"
+        }
+      ],
+      "notes": "Company news explicitly states AUD; several aggregators incorrectly display unqualified $3M as USD. Collide Capital led according to InnovationAus.",
+      "researchedAt": "2026-11-21",
+      "financingType": "equity"
+    },
+    {
+      "id": "au-cuttable-20261022",
+      "name": "Cuttable",
+      "country": "Australia",
+      "sector": "AI",
+      "description": "Advertising platform that uses a brand's creative assets and performance data to generate and improve ads.",
+      "stage": "Series A",
+      "announcementDate": "2026-10-22",
+      "amount": 20000000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Cuttable relaunches as the AI ad platform that learns, backed by a $20 million Series A",
+        "url": "https://www.prnewswire.com/apac/news-releases/cuttable-relaunches-as-the-ai-ad-platform-that-learns-backed-by-a-20-million-series-a-302916406.html"
+      },
+      "founders": [
+        {
+          "name": "Sam Kroonenburg",
+          "role": "Co-founder",
+          "bio": "Previously co-founded A Cloud Guru before building Cuttable.",
+          "sourceUrl": "https://campaignbrief.com/cuttable-relaunches-as-the-ai-ad-platform-that-learns-backed-by-a-20-million-series-a/"
+        },
+        {
+          "name": "Ed Ring",
+          "role": "Co-founder",
+          "bio": "Former Swisse executive who runs Cuttable with Sam Kroonenburg.",
+          "sourceUrl": "https://campaignbrief.com/cuttable-relaunches-as-the-ai-ad-platform-that-learns-backed-by-a-20-million-series-a/"
+        },
+        {
+          "name": "Jack White",
+          "role": "Co-founder",
+          "bio": "Started Melbourne creative agency Sunday Gravy in 2021 and advises Cuttable.",
+          "sourceUrl": "https://campaignbrief.com/cuttable-relaunches-as-the-ai-ad-platform-that-learns-backed-by-a-20-million-series-a/"
+        }
+      ],
+      "notes": "Company-issued PRNewswire release Oct22 is used rather than aggregator Oct21 dates. Airtree led, with Square Peg, Rampersand and Glitch Capital returning.",
+      "researchedAt": "2026-11-21",
+      "financingType": "equity"
+    },
+    {
+      "id": "au-mp-space-20261026",
+      "name": "MP Space",
+      "country": "Australia",
+      "sector": "Space",
+      "description": "Sydney company developing spacecraft power hardware and software, including satellite battery packs.",
+      "stage": "Seed",
+      "announcementDate": "2026-10-26",
+      "amount": 23000000,
+      "currency": "AUD",
+      "usdAmount": 16000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Ex-Tesla duo's startup lands one of Australia's biggest space seed rounds",
+        "url": "https://www.forbes.com.au/covers/uncategorized/mp-space-powers-liftoff-with-23-million-seed-raise/"
+      },
+      "usdSource": {
+        "title": "MP Space raises $23m in seed round led by Blackbird",
+        "url": "https://www.capitalbrief.com/briefing/mp-space-raises-23m-in-seed-round-led-by-blackbird-359c36e9-3969-4e63-8e90-75ebf47a59cd/"
+      },
+      "founders": [
+        {
+          "name": "Jay Manley",
+          "role": "Co-founder and CEO",
+          "bio": "Former Tesla engineer who spent eight years in powertrain and energy engineering, including Powerwall development.",
+          "sourceUrl": "https://www.forbes.com.au/covers/uncategorized/mp-space-powers-liftoff-with-23-million-seed-raise/"
+        },
+        {
+          "name": "Sam Paterson",
+          "role": "Co-founder and CCO",
+          "bio": "Worked on Tesla battery packs before technical programme-management roles at Apple, Zoox and Vow.",
+          "sourceUrl": "https://www.forbes.com.au/covers/uncategorized/mp-space-powers-liftoff-with-23-million-seed-raise/"
+        }
+      ],
+      "notes": "Blackbird led; Seraphim Space, Systemiq Capital, Speedinvest and MFV Partners participated. Forbes Oct26 publication used for announcement date; Capital Brief Oct27 explicitly reports USD16M. CEO/CCO roles corroborated at https://spacecyborg.com/news/mp-space-23m-seed-satellite-batteries/ . USD amount rounded as reported.",
+      "researchedAt": "2026-11-21",
+      "financingType": "equity"
+    },
+    {
+      "id": "au-metacognition-20261028",
+      "name": "Metacognition",
+      "country": "Australia",
+      "sector": "AI",
+      "description": "AI systems with persistent memory and reasoning, including robot navigation technology.",
+      "stage": "Pre-Seed extension",
+      "announcementDate": "2026-10-28",
+      "amount": 5000000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Airtree backs Aussie AI startup after its robotics model beat Alibaba, Mistral",
+        "url": "https://www.forbes.com.au/news/innovation/airtree-backs-aussie-ai-startup-after-its-robotics-model-beat-alibaba-mistral/"
+      },
+      "founders": [
+        {
+          "name": "Anton van den Hengel",
+          "role": "Co-founder",
+          "bio": "Founding director and Chief Scientist of the Australian Institute for Machine Learning; previously a Director of Machine Learning at Amazon.",
+          "sourceUrl": "https://metacognitionai.com/"
+        },
+        {
+          "name": "Stephen Gould",
+          "role": "Co-founder",
+          "bio": "Former Amazon Principal Research Scientist and co-founder of Sensory Networks, acquired by Intel.",
+          "sourceUrl": "https://metacognitionai.com/"
+        },
+        {
+          "name": "Paul Dalby",
+          "role": "Co-founder",
+          "bio": "Research and innovation strategist working on partnerships among industry, government and academia.",
+          "sourceUrl": "https://metacognitionai.com/"
+        }
+      ],
+      "notes": "Only incremental A$5M from Airtree is counted. A$15M is cumulative pre-seed including an earlier A$10M round outside the window. Oct28 is Forbes publication date; some aggregators show Oct27.",
+      "researchedAt": "2026-11-21",
+      "financingType": "equity"
+    },
+    {
+      "id": "au-copy-geek-20261029",
+      "name": "Copy Geek",
+      "country": "Australia",
+      "sector": "Fintech",
+      "description": "Copy-trading software for cryptocurrency exchanges and professional traders.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-29",
+      "amount": 2000000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Copy Geek Raises A$2M Pre-Seed to Bring Its Copy-Trading Engine to More Exchanges",
+        "url": "https://www.streetinsider.com/Press%2BReleases/Copy%2BGeek%2BRaises%2BA%242M%2BPre-Seed%2Bto%2BBring%2BIts%2BCopy-Trading%2BEngine%2Bto%2BMore%2BExchanges/27253420.html"
+      },
+      "founders": [
+        {
+          "name": "Chris Ji",
+          "role": "Founder",
+          "bio": "Founder of Sydney trading-software company Copy Geek, focused on exchange-integrated copy trading.",
+          "sourceUrl": "https://www.streetinsider.com/Press%2BReleases/Copy%2BGeek%2BRaises%2BA%242M%2BPre-Seed%2Bto%2BBring%2BIts%2BCopy-Trading%2BEngine%2Bto%2BMore%2BExchanges/27253420.html"
+        }
+      ],
+      "notes": "Company-issued release dated Oct29 explicitly says closed A$2M pre-seed. Led by David Issa and Thomas Boga on behalf of Sydney private investors. No USD conversion asserted.",
+      "researchedAt": "2026-11-21",
+      "financingType": "equity"
+    },
+    {
+      "id": "au-indrus-20261105",
+      "name": "Indrus",
+      "country": "Australia",
+      "sector": "AI",
+      "description": "Computer vision software that tracks trucks and trailers using existing logistics-yard cameras.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-11-05",
+      "amount": 750000,
+      "currency": "AUD",
+      "usdAmount": 526000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Indrus Raises $750,000 Pre-seed",
+        "url": "https://www.thesaasnews.com/news/indrus-raises-750000-pre-seed/"
+      },
+      "usdSource": {
+        "title": "Funding Wrap of The Week, 01 November – 06 November",
+        "url": "https://startuprise.org/funding-wrap-of-the-week-asian-startups-funding-roundup-01-november-06-november/"
+      },
+      "founders": [
+        {
+          "name": "Ryan Liebregts",
+          "role": "Co-founder and CEO",
+          "bio": "Met his co-founder while studying mechatronics engineering at Curtin University.",
+          "sourceUrl": "https://www.thesaasnews.com/news/indrus-raises-750000-pre-seed/"
+        },
+        {
+          "name": "Dre Siwela",
+          "role": "Co-founder",
+          "bio": "Studied mechatronics engineering at Curtin University and co-founded Indrus in 2025.",
+          "sourceUrl": "https://www.thesaasnews.com/news/indrus-raises-750000-pre-seed/"
+        }
+      ],
+      "notes": "TheSaaSNews published Nov6 but explicitly identifies funding date Nov5. US$526K is a rounded source-reported equivalent, not an independent FX calculation.",
+      "researchedAt": "2026-11-21",
+      "financingType": "equity"
+    },
+    {
+      "id": "au-i14-20261105",
+      "name": "i14",
+      "country": "Australia",
+      "sector": "AI",
+      "description": "University of Melbourne spinout developing more efficient generative AI architectures inspired by cognitive science.",
+      "stage": "Seed",
+      "announcementDate": "2026-11-05",
+      "amount": 9000000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Virescent Ventures backs i14 in A$9 million seed round",
+        "url": "https://www.webull.com/news/15873857388583936"
+      },
+      "founders": [
+        {
+          "name": "Tom McLeod",
+          "role": "Co-founder and CEO",
+          "bio": "Leads the Melbourne AI research and technology company spun out of University of Melbourne research.",
+          "sourceUrl": "https://www.trysignalbase.com/news/funding/i14-raises-2-8m-seed-round"
+        },
+        {
+          "name": "Simon Dennis",
+          "role": "Co-founder",
+          "bio": "Member of the founding team translating University of Melbourne cognitive-science research into AI architecture.",
+          "sourceUrl": "https://www.tinalleyventures.com/portfolio/i14"
+        },
+        {
+          "name": "Kevin Shabahang",
+          "role": "Co-founder",
+          "bio": "Member of the University of Melbourne spinout's founding team.",
+          "sourceUrl": "https://www.tinalleyventures.com/portfolio/i14"
+        },
+        {
+          "name": "Michael Diamond",
+          "role": "Co-founder",
+          "bio": "Member of the University of Melbourne spinout's founding team.",
+          "sourceUrl": "https://www.tinalleyventures.com/portfolio/i14"
+        }
+      ],
+      "notes": "Investor-origin content published Nov5 per Public Technologies syndication; SmartCompany Nov6 also reports A$9M. An aggregator's $2.8M record conflicts and is not used for this round amount. Exact cash-close date not established.",
+      "researchedAt": "2026-11-21",
+      "financingType": "equity"
+    },
+    {
+      "id": "au-vudoo-20261109",
+      "name": "Vudoo",
+      "country": "Australia",
+      "sector": "SaaS",
+      "description": "Commerce software enabling purchases inside advertising, video and other digital content.",
+      "stage": "Series B",
+      "announcementDate": "2026-11-09",
+      "amount": 22000000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "financingType": "equity",
+      "fundingSource": {
+        "title": "Vudoo secures A$22m Series B and appoints new COO to drive global growth",
+        "url": "https://vudoo.com/newsroom/vudoo-secures-a-22m-series-b-and-appoints-new-coo-to-drive-global-growth"
+      },
+      "founders": [
+        {
+          "name": "Nick Morgan",
+          "role": "Founder and CEO",
+          "bio": "Built Vudoo around interactive video and in-content checkout, leading development from behavioural analytics toward commerce transactions.",
+          "sourceUrl": "https://vudoo.com/newsroom/life-in-digital-transactable-video-content-with-vudoo/"
+        }
+      ],
+      "notes": "Issuer says closed A$22M Series B on Nov9, led by Blue Sky Capital with existing family-office investors. Primary amount retained; aggregator USD values vary. Sector SaaS is dashboard taxonomy for commerce infrastructure. Company release names Morgan as founder; this record does not assert the list is exhaustive.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "au-q-ctrl-20261112",
+      "name": "Q-CTRL",
+      "country": "Australia",
+      "sector": "AI",
+      "description": "AI-powered quantum infrastructure software for controlling quantum computers and enabling quantum navigation.",
+      "stage": "Series C",
+      "announcementDate": "2026-11-12",
+      "amount": 290000000,
+      "currency": "USD",
+      "usdAmount": 290000000,
+      "fundingType": "equity",
+      "financingType": "equity",
+      "fundingSource": {
+        "title": "Q-CTRL Secures US$290 Million Series C Funding Led by Salesforce Ventures",
+        "url": "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai"
+      },
+      "founders": [
+        {
+          "name": "Michael J. Biercuk",
+          "role": "Founder and CEO",
+          "bio": "Quantum control scientist and former University of Sydney professor; earned his PhD at Harvard and previously advised DARPA on quantum technology.",
+          "sourceUrl": "https://q-ctrl.com/press-kit"
+        }
+      ],
+      "notes": "Nov12 issuer release explicitly states US$290M (A$415M), not A$424M found in some databases. Salesforce Ventures led. This is the new Series C; older Series B aggregate and extensions are not added. Company says unicorn but publishes no exact valuation. AI is dashboard mapping for its AI-for-quantum infrastructure software.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "au-refilled-20261113",
+      "name": "Refilled",
+      "country": "Australia",
+      "sector": "Climate Tech",
+      "description": "Connected office drinks dispensers designed to replace single-use bottled beverages.",
+      "stage": "Series A",
+      "announcementDate": "2026-11-13",
+      "amount": 5600000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "financingType": "equity",
+      "fundingSource": {
+        "title": "Thirst quenched: Office drinks dispenser Refilled taps $5.6 million Series A",
+        "url": "https://www.startupdaily.net/topic/funding/thirst-quenched-office-drinks-dispenser-refilled-taps-5-6-million-series-a/"
+      },
+      "founders": [
+        {
+          "name": "Ryan Nelson",
+          "role": "Founder and CEO",
+          "bio": "Previously co-founded Foodbomb; developed Refilled after seeing bottled drinks beside a broken water fountain at his gym.",
+          "sourceUrl": "https://www.startupdaily.net/topic/funding/thirst-quenched-office-drinks-dispenser-refilled-taps-5-6-million-series-a/"
+        }
+      ],
+      "notes": "Nov13 funding announcement, not cash-close date. OIF Ventures led with Melt Ventures and David Paradice. A$5.6M round amount differs from cumulative A$7.5M funding; only round counted. Lead investor corroborates round and founder/CEO at https://au.linkedin.com/company/oifventures . One aggregator incorrectly reports US$525M; rejected. Climate Tech classification follows Startup Daily's coverage category and single-use-plastic reduction use case.",
+      "researchedAt": "2026-11-21"
+    }
+  ],
+  "gaps": [
+    "Ten selected Australian companies in Oct19-Nov15, not an exhaustive national dataset. All selected records are equity announcements; debt and grants are excluded.",
+    "Q-CTRL's US$290M alone establishes observed country funding above US$1M in Nov9-Nov15. Missing USD equivalents remain null; no invented FX conversion.",
+    "Weekly observed original-currency sums: Oct19-Oct25 A$23M; Oct26-Nov1 A$30M; Nov2-Nov8 A$9.75M; Nov9-Nov15 A$27.6M plus US$290M. These mixed-currency facts must not be directly added without sourced FX.",
+    "All seven retained funding URLs were reopened during this refresh. Previously researched founder biographies were retained with their original source links; not every founder link was re-opened in this refresh.",
+    "Publication/announcement date drives the reporting week. Actual cash receipt dates are generally not established.",
+    "Only incremental financing is counted: Metacognition A$5M, not cumulative A$15M; Refilled A$5.6M, not cumulative A$7.5M."
+  ],
+  "excludedCandidates": [
+    {
+      "name": "Archa",
+      "reason": "Oct13 announcement outside refreshed Oct19-Nov15 window.",
+      "sourceUrl": "https://newsx.io/2026/10/16/three-anz-startups-that-raised-20-3-million-this-week/"
+    },
+    {
+      "name": "RedOwl",
+      "reason": "Oct13 announcement outside refreshed window.",
+      "sourceUrl": "https://redowl.ai/news/tidal-ventures-pours-into-mastercard-backed-fintech-redowls-seed-round"
+    },
+    {
+      "name": "Eudaemon Technologies",
+      "reason": "Oct13 announcement outside refreshed window.",
+      "sourceUrl": "https://markets.financialcontent.com/stocks/article/bizwire-2026-10-13-australian-startup-that-reinvented-the-condom-gears-up-to-take-it-to-the-world"
+    },
+    {
+      "name": "AutoSwift",
+      "reason": "Nov10 strategic investment described as close to A$10M; exact amount and legal instrument not disclosed. Kept out of exact equity totals.",
+      "sourceUrl": "https://www.prnewswire.com/apac/news-releases/autoswift-secures-close-to-a10-million-from-singapores-x-star-technology-to-scale-ai-wingman-302933956.html"
+    },
+    {
+      "name": "Provectus Algae",
+      "reason": "Aggregators variously assign Nov13 or Nov15; company's currently linked US$4.3M extension release URL dates Nov17 outside window. Excluded pending reconciliation rather than guessing announcement date.",
+      "sourceUrl": "https://www.businesswire.com/news/home/20261117012196/en/Provectus-Algae-Closes-Series-A-Extension-as-Breakthrough-Programs-Move-Toward-Commercial-Scale"
+    }
+  ]
+}

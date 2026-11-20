@@ -1,112 +1,10 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-11-11",
-  "windowStart": "2026-10-12",
-  "windowEnd": "2026-11-08",
+  "researchedAt": "2026-11-21",
+  "windowStart": "2026-10-19",
+  "windowEnd": "2026-11-15",
+  "previousSnapshotDate": "2026-11-11",
   "records": [
-    {
-      "id": "au-archa-20261013",
-      "name": "Archa",
-      "country": "Australia",
-      "sector": "Fintech",
-      "description": "Corporate credit cards and software for managing business spending.",
-      "stage": "Series A",
-      "announcementDate": "2026-10-13",
-      "amount": 11000000,
-      "currency": "AUD",
-      "usdAmount": null,
-      "fundingType": "equity",
-      "fundingSource": {
-        "title": "Three ANZ startups that raised $20.3 million this week",
-        "url": "https://newsx.io/2026/10/16/three-anz-startups-that-raised-20-3-million-this-week/"
-      },
-      "founders": [
-        {
-          "name": "Oliver Kidd",
-          "role": "Founder and CEO",
-          "bio": "Previously worked in corporate law and company-secretarial roles before building a business credit platform.",
-          "sourceUrl": "https://businessworldaustralia.com.au/bwa-spotlights/startup-showcase/archa/"
-        }
-      ],
-      "notes": "The separate A$50M debt facility is excluded from this equity amount. Announcement date supported by the Story Recruitment Australian Startup Funding Database; recap published Oct16. No unsupported USD conversion.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "au-redowl-20261013",
-      "name": "RedOwl",
-      "country": "Australia",
-      "sector": "Fintech",
-      "description": "AI financial governance software that identifies invoicing errors, spending violations and margin leakage.",
-      "stage": "Seed",
-      "announcementDate": "2026-10-13",
-      "amount": 5300000,
-      "currency": "AUD",
-      "usdAmount": 3700000,
-      "fundingType": "equity",
-      "fundingSource": {
-        "title": "Tidal Ventures pours into Mastercard-backed fintech RedOwl's seed round",
-        "url": "https://redowl.ai/news/tidal-ventures-pours-into-mastercard-backed-fintech-redowls-seed-round"
-      },
-      "usdSource": {
-        "title": "Tidal Ventures Joins Mastercard in FinTech Startup, RedOwl",
-        "url": "https://www.asiape.com/publication/tidal-ventures-joins-mastercard-in-fintech-startup-redowl"
-      },
-      "founders": [
-        {
-          "name": "Jitto Arulampalam",
-          "role": "Co-founder",
-          "bio": "Co-founded Melbourne financial governance startup RedOwl in 2024.",
-          "sourceUrl": "https://redowl.ai/news/tidal-ventures-pours-into-mastercard-backed-fintech-redowls-seed-round"
-        },
-        {
-          "name": "Thushan Shanmugarajah",
-          "role": "Co-founder",
-          "bio": "Co-founded RedOwl in 2024 to address financial margin leakage.",
-          "sourceUrl": "https://redowl.ai/news/tidal-ventures-pours-into-mastercard-backed-fintech-redowls-seed-round"
-        }
-      ],
-      "notes": "US$3.7M is the rounded equivalent explicitly reported by Asia Private Equity Centre on Oct14, not independently converted. Some aggregators show other rounded equivalents; retain original A$5.3M as authoritative. Tidal Ventures led; CP Ventures participated.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "au-eudaemon-20261013",
-      "name": "Eudaemon Technologies",
-      "country": "Australia",
-      "sector": "Healthtech",
-      "description": "Clinical-stage medtech developing hydrogel barrier technology and a hydrogel condom.",
-      "stage": "Seed",
-      "announcementDate": "2026-10-13",
-      "amount": 4500000,
-      "currency": "AUD",
-      "usdAmount": null,
-      "fundingType": "equity",
-      "fundingSource": {
-        "title": "Australian startup that reinvented the condom gears up to take it to the world",
-        "url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-10-13-australian-startup-that-reinvented-the-condom-gears-up-to-take-it-to-the-world"
-      },
-      "founders": [
-        {
-          "name": "Nick Northcott",
-          "role": "Co-founder and Executive Chairman",
-          "bio": "Executive and co-founder involved in commercialising the company's hydrogel technology.",
-          "sourceUrl": "https://eudaemontech.com/"
-        },
-        {
-          "name": "Simon Cook",
-          "role": "Co-founder and Executive Director, Product and Technology",
-          "bio": "Scientist and Fulbright Fellow who helped translate hydrogel research into medical-device development.",
-          "sourceUrl": "https://medicalresearch.nsw.gov.au/about/news/2023/the-next-gen-condom-thats-a-step-closer-to-changing-lives"
-        },
-        {
-          "name": "Robert Gorkin",
-          "role": "Co-founder and Non-Executive Director",
-          "bio": "Biomedical engineer involved in the Gates Foundation-backed hydrogel research programme.",
-          "sourceUrl": "https://medicalresearch.nsw.gov.au/about/news/2023/the-next-gen-condom-thats-a-step-closer-to-changing-lives"
-        }
-      ],
-      "notes": "Company-issued Business Wire announcement reports completed A$4.5M seed round. The newly opened A$10M raise is a target and excluded. Oct13 is publication/announcement date, not claimed cash receipt date.",
-      "researchedAt": "2026-11-11"
-    },
     {
       "id": "au-syncrowin-20261019",
       "name": "Syncrowin",
@@ -138,7 +36,8 @@
         }
       ],
       "notes": "Company news explicitly states AUD; several aggregators incorrectly display unqualified $3M as USD. Collide Capital led according to InnovationAus.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "au-cuttable-20261022",
@@ -177,7 +76,8 @@
         }
       ],
       "notes": "Company-issued PRNewswire release Oct22 is used rather than aggregator Oct21 dates. Airtree led, with Square Peg, Rampersand and Glitch Capital returning.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "au-mp-space-20261026",
@@ -214,7 +114,8 @@
         }
       ],
       "notes": "Blackbird led; Seraphim Space, Systemiq Capital, Speedinvest and MFV Partners participated. Forbes Oct26 publication used for announcement date; Capital Brief Oct27 explicitly reports USD16M. CEO/CCO roles corroborated at https://spacecyborg.com/news/mp-space-23m-seed-satellite-batteries/ . USD amount rounded as reported.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "au-metacognition-20261028",
@@ -253,7 +154,8 @@
         }
       ],
       "notes": "Only incremental A$5M from Airtree is counted. A$15M is cumulative pre-seed including an earlier A$10M round outside the window. Oct28 is Forbes publication date; some aggregators show Oct27.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "au-copy-geek-20261029",
@@ -280,7 +182,8 @@
         }
       ],
       "notes": "Company-issued release dated Oct29 explicitly says closed A$2M pre-seed. Led by David Issa and Thomas Boga on behalf of Sydney private investors. No USD conversion asserted.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "au-indrus-20261105",
@@ -317,7 +220,8 @@
         }
       ],
       "notes": "TheSaaSNews published Nov6 but explicitly identifies funding date Nov5. US$526K is a rounded source-reported equivalent, not an independent FX calculation.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "au-i14-20261105",
@@ -362,7 +266,89 @@
         }
       ],
       "notes": "Investor-origin content published Nov5 per Public Technologies syndication; SmartCompany Nov6 also reports A$9M. An aggregator's $2.8M record conflicts and is not used for this round amount. Exact cash-close date not established.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "au-vudoo-20261109",
+      "name": "Vudoo",
+      "country": "Australia",
+      "sector": "SaaS",
+      "description": "Commerce software enabling purchases inside advertising, video and other digital content.",
+      "stage": "Series B",
+      "announcementDate": "2026-11-09",
+      "amount": 22000000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Vudoo secures A$22m Series B and appoints new COO to drive global growth",
+        "url": "https://vudoo.com/newsroom/vudoo-secures-a-22m-series-b-and-appoints-new-coo-to-drive-global-growth"
+      },
+      "founders": [
+        {
+          "name": "Nick Morgan",
+          "role": "Founder and CEO",
+          "bio": "Built Vudoo around interactive video and in-content checkout, leading development from behavioural analytics toward commerce transactions.",
+          "sourceUrl": "https://vudoo.com/newsroom/life-in-digital-transactable-video-content-with-vudoo/"
+        }
+      ],
+      "notes": "Issuer says closed A$22M Series B on Nov9, led by Blue Sky Capital with existing family-office investors. Primary amount retained; aggregator USD values vary. Sector SaaS is dashboard taxonomy for commerce infrastructure. Company release names Morgan as founder; this record does not assert the list is exhaustive.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "au-q-ctrl-20261112",
+      "name": "Q-CTRL",
+      "country": "Australia",
+      "sector": "Quantum",
+      "description": "AI-powered quantum infrastructure software for controlling quantum computers and enabling quantum navigation.",
+      "stage": "Series C",
+      "announcementDate": "2026-11-12",
+      "amount": 290000000,
+      "currency": "USD",
+      "usdAmount": 290000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Q-CTRL Secures US$290 Million Series C Funding Led by Salesforce Ventures",
+        "url": "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai"
+      },
+      "founders": [
+        {
+          "name": "Michael J. Biercuk",
+          "role": "Founder and CEO",
+          "bio": "Quantum control scientist and former University of Sydney professor; earned his PhD at Harvard and previously advised DARPA on quantum technology.",
+          "sourceUrl": "https://q-ctrl.com/press-kit"
+        }
+      ],
+      "notes": "Nov12 issuer release explicitly states US$290M (A$415M), not A$424M found in some databases. Salesforce Ventures led. This is the new Series C; older Series B aggregate and extensions are not added. Company says unicorn but publishes no exact valuation. AI is dashboard mapping for its AI-for-quantum infrastructure software.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "au-refilled-20261113",
+      "name": "Refilled",
+      "country": "Australia",
+      "sector": "Climate Tech",
+      "description": "Connected office drinks dispensers designed to replace single-use bottled beverages.",
+      "stage": "Series A",
+      "announcementDate": "2026-11-13",
+      "amount": 5600000,
+      "currency": "AUD",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Thirst quenched: Office drinks dispenser Refilled taps $5.6 million Series A",
+        "url": "https://www.startupdaily.net/topic/funding/thirst-quenched-office-drinks-dispenser-refilled-taps-5-6-million-series-a/"
+      },
+      "founders": [
+        {
+          "name": "Ryan Nelson",
+          "role": "Founder and CEO",
+          "bio": "Previously co-founded Foodbomb; developed Refilled after seeing bottled drinks beside a broken water fountain at his gym.",
+          "sourceUrl": "https://www.startupdaily.net/topic/funding/thirst-quenched-office-drinks-dispenser-refilled-taps-5-6-million-series-a/"
+        }
+      ],
+      "notes": "Nov13 funding announcement, not cash-close date. OIF Ventures led with Melt Ventures and David Paradice. A$5.6M round amount differs from cumulative A$7.5M funding; only round counted. Lead investor corroborates round and founder/CEO at https://au.linkedin.com/company/oifventures . One aggregator incorrectly reports US$525M; rejected. Climate Tech classification follows Startup Daily's coverage category and single-use-plastic reduction use case.",
+      "researchedAt": "2026-11-21"
     },
     {
       "id": "research-netherlands-return",
@@ -395,7 +381,8 @@
         }
       ],
       "notes": "Project/portfolio financing underwritten by Deutsche Bank and Rabobank, not VC equity. Founder status/background is secondary-source reporting; current leadership corroborated at https://return.energy/about-us.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-netherlands-braid",
@@ -410,15 +397,15 @@
       "usdAmount": 38000000,
       "fundingType": "equity",
       "fundingSource": {
-        "title": "Braid raises $38M Series A",
-        "url": "https://www.startup.eu/investments/braid-38-m-series-a-10-2026"
+        "title": "KPN Ventures: Braid raises $38M Series A",
+        "url": "https://www.kpnventures.com/news/braid-raises-38m-series-a-to-put-mobile-connectivity-inside-the-apps-of-global-enterprises"
       },
       "founders": [
         {
           "name": "Jignesh Dave",
           "role": "Founder and CEO",
           "bio": "Previously worked in banking and ran a mobile virtual network operator.",
-          "sourceUrl": "https://www.startup.eu/investments/braid-38-m-series-a-10-2026"
+          "sourceUrl": "https://www.kpnventures.com/news/braid-raises-38m-series-a-to-put-mobile-connectivity-inside-the-apps-of-global-enterprises"
         },
         {
           "name": "Vishal Dave",
@@ -433,8 +420,9 @@
           "sourceUrl": "https://www.livemint.com/companies/news/mobile-connectivity-startup-braid-raises-38-million-from-octopus-ventures-heres-how-it-plans-to-use-the-funding/amp-11793280746390.html"
         }
       ],
-      "notes": "Oct29 is funding coverage date; Oct28 coverage also exists, and partner release Nov2. All refer to the same round; count once.",
-      "researchedAt": "2026-11-11"
+      "notes": "Oct29 is funding coverage date; Oct28 coverage also exists, and partner release Nov2. All refer to the same round; count once. Refresh: investor announcement corroborates Oct29 and $38M. Funding source upgraded to primary investor release.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-netherlands-hardt-hyperloop",
@@ -461,7 +449,8 @@
         }
       ],
       "notes": "Exact amount undisclosed; company describes a multi-million-euro investment led by Green Rock with Perpetuum Ventures and Urban Impact Ventures. Funding supports continuing Hardt Group operations after one group company entered bankruptcy. Instrument specifics not stated. Exclude from disclosed-dollar totals. Founder list incomplete.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-netherlands-indurex",
@@ -494,7 +483,8 @@
         }
       ],
       "notes": "Source-reported USD figure is approximate; round stage not named. Primary release mirrored at https://www.streetinsider.com/PRNewswire/Indurex%2BRaises%2B%E2%82%AC7%2BMillion%2Bto%2BBring%2BEngineering%2BIntelligence%2Bto%2BCritical%2BInfrastructure%2Band%2BIndustrial%2BOperations/27220086.html.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-netherlands-photon-bridge",
@@ -527,7 +517,8 @@
         }
       ],
       "notes": "Previously Photon IP. Primary release does not name a round stage.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-netherlands-huppa",
@@ -560,79 +551,8 @@
         }
       ],
       "notes": "Investor portfolio corroborates founders and €1M October round. Some aggregators show earlier dates; Oct19 explicitly reported as announcement date.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "research-netherlands-learned",
-      "name": "Learned",
-      "country": "Netherlands",
-      "sector": "SaaS",
-      "description": "Performance reviews, employee development and compensation software.",
-      "stage": "Growth financing",
-      "announcementDate": "2026-10-15",
-      "amount": 3000000,
-      "currency": "EUR",
-      "usdAmount": null,
-      "fundingType": "mixed",
-      "fundingSource": {
-        "title": "Utrecht-based Learned raises €3M",
-        "url": "https://www.vectrix.nl/en/news/4033/learned-raises-3-million/"
-      },
-      "founders": [
-        {
-          "name": "Rick Kuijf",
-          "role": "Co-founder and CEO",
-          "bio": "Founded Learned with his brothers in 2018 after encountering performance-review problems as a manager.",
-          "sourceUrl": "https://www.rabobank.nl/en/business/startups-and-scale-ups/articles/011525266-learned-fairer-evaluation-and-rewards-with-ai"
-        },
-        {
-          "name": "Paul Kuijf",
-          "role": "Co-founder",
-          "bio": "Co-founded Learned with brothers Rick and Joost in 2018.",
-          "sourceUrl": "https://www.rabobank.nl/en/business/startups-and-scale-ups/articles/011525266-learned-fairer-evaluation-and-rewards-with-ai"
-        },
-        {
-          "name": "Joost Kuijf",
-          "role": "Co-founder",
-          "bio": "Co-founded Learned with brothers Rick and Paul in 2018.",
-          "sourceUrl": "https://www.rabobank.nl/en/business/startups-and-scale-ups/articles/011525266-learned-fairer-evaluation-and-rewards-with-ai"
-        }
-      ],
-      "notes": "Earliest reviewed report is Oct15; secondary report Oct16 describes €2M Arches Capital plus €1M Rabobank growth capital. Instrument mix not fully disclosed; exclude from pure equity totals. https://www.dutchstartup.ai/en/news/learned-raises-3-million-to-fund-salary-transparency-and-european-growth",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "research-netherlands-parkmundo",
-      "name": "ParkMundo",
-      "country": "Netherlands",
-      "sector": "SaaS",
-      "description": "Airport parking marketplace and B2B travel distribution.",
-      "stage": "Seed",
-      "announcementDate": "2026-10-13",
-      "amount": 2300000,
-      "currency": "EUR",
-      "usdAmount": null,
-      "fundingType": "mixed",
-      "fundingSource": {
-        "title": "ParkMundo raises €2.3M",
-        "url": "https://www.vestbee.com/insights/articles/park-mundo-raises-2-3-m"
-      },
-      "founders": [
-        {
-          "name": "Jeroen van den Eerenbeemt",
-          "role": "Founder",
-          "bio": "Started the company in 2013 as Vliegen en Parkeren.",
-          "sourceUrl": "https://www.vestbee.com/insights/articles/park-mundo-raises-2-3-m"
-        },
-        {
-          "name": "Martijn Meeuws",
-          "role": "Co-founder and CEO",
-          "bio": "Joined shortly after formation and helped expand the airport-parking platform internationally.",
-          "sourceUrl": "https://www.vestbee.com/insights/articles/park-mundo-raises-2-3-m"
-        }
-      ],
-      "notes": "Angel investment alongside Rabobank financing; equity/debt split not disclosed. Exclude from pure equity totals.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-netherlands-fltrd",
@@ -666,46 +586,8 @@
       ],
       "notes": "Amount is a disclosed lower bound (over €500K), not an exact round total. Aggregator links to Tech.eu and Dutch reporting dated Oct29. Other profiles incorrectly assign Finland/Belgium; official team and LinkedIn identify the Dutch company.",
       "amountQualifier": "more than",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "research-netherlands-gaslab",
-      "name": "GasLab",
-      "country": "Netherlands",
-      "sector": "AI",
-      "description": "Generative music with attribution and artist revenue sharing.",
-      "stage": "Pre-Seed",
-      "announcementDate": "2026-10-16",
-      "amount": 1000000,
-      "currency": "USD",
-      "usdAmount": 1000000,
-      "fundingType": "equity",
-      "fundingSource": {
-        "title": "GasLab launches with $1M pre-seed",
-        "url": "https://tech.eu/2026/10/16/dj-reinier-zonneveld-launches-ai-music-startup-gasLab-with-1m-pre-seed-funding"
-      },
-      "founders": [
-        {
-          "name": "Reinier Zonneveld",
-          "role": "Co-founder",
-          "bio": "DJ and producer who developed an earlier AI model using his own music catalogue.",
-          "sourceUrl": "https://tech.eu/2026/10/16/dj-reinier-zonneveld-launches-ai-music-startup-gasLab-with-1m-pre-seed-funding"
-        },
-        {
-          "name": "Cas Luuring",
-          "role": "Co-founder",
-          "bio": "Zonneveld’s long-term business partner; worked with him on machine learning for music.",
-          "sourceUrl": "https://tech.eu/2026/10/16/dj-reinier-zonneveld-launches-ai-music-startup-gasLab-with-1m-pre-seed-funding"
-        },
-        {
-          "name": "Thijs Emondts",
-          "role": "Co-founder",
-          "bio": "Former venture-capital partner and Uber general manager.",
-          "sourceUrl": "https://tech.eu/2026/10/16/dj-reinier-zonneveld-launches-ai-music-startup-gasLab-with-1m-pre-seed-funding"
-        }
-      ],
-      "notes": "Tech.eu funding report dated Oct16; some aggregators show Oct14 or Oct15. Report-date basis uses Oct16.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-sweden-green-voltis",
@@ -732,7 +614,8 @@
         }
       ],
       "notes": "Primary announcement names Lochpine Capital as sole investor. Other co-founders reported secondarily but not expanded here.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-sweden-juritas",
@@ -759,7 +642,8 @@
         }
       ],
       "notes": "Funding report dated Nov4; investor portfolio corroborates founder.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-sweden-sortrace",
@@ -793,7 +677,8 @@
       ],
       "notes": "Investor announcement confirms investment on Nov2 but omits amount. Secondary coverage states approximately $800K/SEK8M. USD amount is reported approximation.",
       "amountQualifier": "approximately",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-sweden-pixel-systems",
@@ -826,7 +711,8 @@
         }
       ],
       "notes": "Primary company release states $3.1M. Secondary trackers report €2.7M/$3M; use primary USD figure and count once.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-sweden-legora",
@@ -865,7 +751,8 @@
         }
       ],
       "notes": "Primary release is jointly datelined New York and Stockholm. Sweden attribution follows founding/engineering base; multi-HQ company, not exclusively Swedish.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-sweden-vessla",
@@ -898,94 +785,8 @@
         }
       ],
       "notes": "Founder list may be incomplete; no biography beyond sourced roles is inferred.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "research-sweden-miracly",
-      "name": "Miracly",
-      "country": "Sweden",
-      "sector": "AI",
-      "description": "Marketing automation and visibility in AI search.",
-      "stage": "Pre-Seed",
-      "announcementDate": "2026-10-14",
-      "amount": 1800000,
-      "currency": "EUR",
-      "usdAmount": null,
-      "fundingType": "equity",
-      "fundingSource": {
-        "title": "Miracly launches with €1.8M pre-seed",
-        "url": "https://tech.eu/2026/10/14/miracly-launches-with-eur18m-to-automate-ai-powered-marketing/"
-      },
-      "founders": [
-        {
-          "name": "Bjorn Bergstrom",
-          "role": "Co-founder",
-          "bio": "Co-founded the AI marketing platform developed by The Wild Ventures.",
-          "sourceUrl": "https://tech.eu/2026/10/14/miracly-launches-with-eur18m-to-automate-ai-powered-marketing/"
-        }
-      ],
-      "notes": "Company has offices in Sweden and Singapore; country attribution follows Stockholm funding coverage. Founder spelling follows source.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "research-sweden-olsaro",
-      "name": "OlsAro",
-      "country": "Sweden",
-      "sector": "Biotech",
-      "description": "Climate-resilient cereal genetics and breeding platform.",
-      "stage": "Seed",
-      "announcementDate": "2026-10-14",
-      "amount": 5000000,
-      "currency": "EUR",
-      "usdAmount": 5500000,
-      "fundingType": "equity",
-      "fundingSource": {
-        "title": "OlsAro raises €5M ($5.5M) seed",
-        "url": "https://agfundernews.com/olsaro-raises-5-5m-seed-round-as-salt-tolerant-wheat-nears-market"
-      },
-      "founders": [
-        {
-          "name": "Olof Olsson",
-          "role": "Co-founder",
-          "bio": "Professor of molecular biology and OlsAro research director.",
-          "sourceUrl": "https://www.plantlink.se/story-of-success-olsaro-crop-biotech-ab/"
-        },
-        {
-          "name": "Henrik Aronsson",
-          "role": "Co-founder",
-          "bio": "Professor of plant molecular biology; co-founded OlsAro in 2013.",
-          "sourceUrl": "https://www.plantlink.se/story-of-success-olsaro-crop-biotech-ab/"
-        }
-      ],
-      "notes": "Source-reported USD equivalent is approximate. GU Ventures is also identified as an institutional founder.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "research-sweden-matters",
-      "name": "Matters",
-      "country": "Sweden",
-      "sector": "Fintech",
-      "description": "AI-native personal finance and subscription banking platform.",
-      "stage": "Pre-Seed",
-      "announcementDate": "2026-10-15",
-      "amount": 5000000,
-      "currency": "USD",
-      "usdAmount": 5000000,
-      "fundingType": "equity",
-      "fundingSource": {
-        "title": "Matters emerges from stealth with $5M pre-seed",
-        "url": "https://matters.inc/press/matters-raises-5m-pre-seed/"
-      },
-      "founders": [
-        {
-          "name": "Per Österström",
-          "role": "Founder and CEO",
-          "bio": "Previously founded Sambla Group, sold to Nordic Capital in 2021.",
-          "sourceUrl": "https://matters.inc/press/matters-raises-5m-pre-seed/"
-        }
-      ],
-      "notes": "Primary release says founded April2026 and based in Stockholm. Not the unrelated Matters Web3/social-media company.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "research-sweden-mucolife-therapeutics",
@@ -1018,7 +819,167 @@
         }
       ],
       "notes": "Grant, not venture equity. Announcement Nov6; Vinnova project page last updated Oct27. Grant award date not independently established. Count by announcement date and exclude equity totals.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "research-netherlands-onodrim-industries",
+      "name": "Onodrim Industries",
+      "country": "Netherlands",
+      "sector": "Deeptech",
+      "description": "Technology-led platform acquiring and scaling European defence and industrial manufacturers.",
+      "stage": "Series A",
+      "announcementDate": "2026-11-09",
+      "amount": 300000000,
+      "currency": "USD",
+      "usdAmount": 300000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Onodrim announces $300M Series A",
+        "url": "https://www.prnewswire.com/news-releases/onodrim-industries-secures-300-million-series-a-at-1-3-billion-valuation-to-strengthen-europes-defence-and-industrial-foundations-302932791.html"
+      },
+      "founders": [
+        {
+          "name": "Aistis Šimaitis",
+          "role": "Co-founder and CEO",
+          "bio": "Former Lithuanian government adviser and Palantir technology leader; holds an Oxford DPhil.",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/onodrim-industries-secures-300-million-series-a-at-1-3-billion-valuation-to-strengthen-europes-defence-and-industrial-foundations-302932791.html"
+        },
+        {
+          "name": "Alexander Blessing",
+          "role": "Co-founder and CTO",
+          "bio": "Former Palantir forward-deployed engineer; studied at Stanford and Cambridge.",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/onodrim-industries-secures-300-million-series-a-at-1-3-billion-valuation-to-strengthen-europes-defence-and-industrial-foundations-302932791.html"
+        }
+      ],
+      "notes": "Company-issued release datelined Amsterdam Nov9. Round led by Lux Capital at $1.3B valuation. Acquisitions/platform financing rather than a single-product startup round. Founder list may be incomplete.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "research-netherlands-optics11",
+      "name": "Optics11",
+      "country": "Netherlands",
+      "sector": "Deeptech",
+      "description": "Fibre-optic sensing for underwater security and electricity-grid monitoring.",
+      "stage": "Follow-on equity",
+      "announcementDate": "2026-11-09",
+      "amount": 50000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Optics11 secures €50M follow-on equity",
+        "url": "https://optics11.com/pressrelease/as-europe-rebuilds-security-infrastructure-structural-investors-commit-another-e50-million-to-optics11-surpassing-e100-million-in-just-15-months/"
+      },
+      "founders": [
+        {
+          "name": "Davide Iannuzzi",
+          "role": "Co-founder",
+          "bio": "Experimental-physics professor at Vrije Universiteit Amsterdam; developed the underlying fibre-top sensing technology.",
+          "sourceUrl": "https://optics11.com/about-us/"
+        },
+        {
+          "name": "Hans Brouwer",
+          "role": "Co-founder",
+          "bio": "Entrepreneur who co-founded the VU spin-off in 2011.",
+          "sourceUrl": "https://optics11.com/about-us/"
+        }
+      ],
+      "notes": "Primary release body says Amsterdam Nov9 although page metadata shows Nov8; body dateline governs. Existing investors FORWARD.one, Value Creation Capital, SET Ventures and JOIN Capital reinvested. Do not confuse with separately operated Optics11 Life.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "research-netherlands-vectory-therapeutics",
+      "name": "VectorY Therapeutics",
+      "country": "Netherlands",
+      "sector": "Biotech",
+      "description": "Vectorised antibody therapies for ALS and other neurodegenerative diseases.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-11-11",
+      "amount": 74500000,
+      "currency": "EUR",
+      "usdAmount": 83500000,
+      "fundingType": "mixed",
+      "fundingSource": {
+        "title": "VectorY announces €74.5M ($83.5M) financing",
+        "url": "https://www.vectorytx.com/news/vectory-expands-pioneer-als-phase-12-clinical-trial-size-4jeae"
+      },
+      "founders": [
+        {
+          "name": "Sander van Deventer",
+          "role": "Co-founder; former executive",
+          "bio": "Antibody and gene-therapy developer, formerly VectorY CTO, CEO and President of R&D; announced departure in June2026.",
+          "sourceUrl": "https://www.linkedin.com/pulse/leaving-vectory-sander-van-deventer-3snqe"
+        }
+      ],
+      "notes": "Company release confirms total €74.5M/$83.5M on Nov11. EIB separately announced a €30M convertible loan agreement the same day: https://www.eib.org/de/press/all/2026-413-dutch-biotech-fighting-als-and-other-neuro-degenerative-diseases-gets-european-backing. Inclusion/split within €74.5M not established; conservatively classify mixed and exclude from pure-equity totals; never add the €30M facility again. Forbion confirms founder status: https://forbion.com/news-insights/news/vectory-appoints-sander-van-deventer-as-ceo-and-makes-key-appointments-to-its-leadership-team/. Netherlands attribution follows Amsterdam base; company also has Boston operations. USD83.5M is the issuer-stated equivalent; the dashboard uses fixed ECB FX for comparison.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "research-sweden-oaiz",
+      "name": "OAIZ",
+      "country": "Sweden",
+      "sector": "AI",
+      "description": "Natural-language workflow builder for reliable enterprise AI automation.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-28",
+      "amount": 23000000,
+      "currency": "SEK",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "OAIZ raises SEK23M (€2M) pre-seed",
+        "url": "https://oresundstartups.com/oaiz-raises-e2-million-pre-seed-to-build-ai-automation-you-can-trust/"
+      },
+      "founders": [
+        {
+          "name": "Daniel Wisenhoff",
+          "role": "Co-founder",
+          "bio": "Co-founder of the Malmö AI automation startup; quoted announcing the funding.",
+          "sourceUrl": "https://oresundstartups.com/oaiz-raises-e2-million-pre-seed-to-build-ai-automation-you-can-trust/"
+        }
+      ],
+      "notes": "Oct28 report states €2M/SEK23M from node.vc, Icebreaker.vc, Karaoke Club and angels. Preserve original SEK amount; do not double-count inconsistent aggregator records as two rounds. Investor portfolio corroborates company: https://www.node.vc/investments. Founder list incomplete.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "research-sweden-sib-solutions",
+      "name": "SiB Solutions",
+      "country": "Sweden",
+      "sector": "AI",
+      "description": "Intelligent video analysis for warehouse and logistics operations.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-10-28",
+      "amount": 20000000,
+      "currency": "SEK",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "SiB Solutions raises SEK20M for international growth",
+        "url": "https://oresundstartups.com/sib-solutions-doubles-contracted-revenue-in-the-us-and-raises-e1-7-million-to-keep-accelerating/"
+      },
+      "founders": [
+        {
+          "name": "Stefan Borg",
+          "role": "Co-founder and CEO",
+          "bio": "Leads the Lund logistics-video and AI software company.",
+          "sourceUrl": "https://sibsolutions.com/artificial-intelligence-sets-new-logistics-quality-standards/"
+        },
+        {
+          "name": "Lennart Bergström",
+          "role": "Co-founder",
+          "bio": "Named among the company founders in its shareholder announcement.",
+          "sourceUrl": "https://www.sibsolutions.com/wp-content/uploads/2022/12/Logtechbolag-tar-in-50-miljoner-fran-Scanias-nya-miljardfond.pdf"
+        },
+        {
+          "name": "Staffan Persson",
+          "role": "Co-founder",
+          "bio": "Named among the company founders in its shareholder announcement.",
+          "sourceUrl": "https://www.sibsolutions.com/wp-content/uploads/2022/12/Logtechbolag-tar-in-50-miljoner-fran-Scanias-nya-miljardfond.pdf"
+        }
+      ],
+      "notes": "Oct28 Øresund report quotes Rapidus: SEK20M from new/existing shareholders, including Scania Growth Capital. Stage not named; equity classification follows shareholder investment wording. Full financial terms not disclosed. Do not substitute approximate €1.7M/€1.8M as original amount.",
+      "researchedAt": "2026-11-21"
     },
     {
       "id": "es-kabilio",
@@ -1051,7 +1012,8 @@
         }
       ],
       "notes": "Picus Capital and Visionaries led; CDTI participated. Stage not consistently named in primary reporting; no guessed USD.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "es-titan",
@@ -1096,7 +1058,8 @@
         }
       ],
       "notes": "Company-issued release. Mix of equity from Highland Europe and Mangrove and BlackRock-managed credit facility; split undisclosed; exclude from pure equity totals.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "es-talky",
@@ -1129,7 +1092,8 @@
         }
       ],
       "notes": "Announcement date is reporting date; financing closed in September. Earlier Spanish coverage dated October 29; same ISO week, not a second round.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "es-allox",
@@ -1174,7 +1138,8 @@
         }
       ],
       "notes": "Asabys led, CDTI and ICF participated. Company gives equivalent €9.4M. This is allox.bio, not the unrelated crypto platform allox.ai.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "es-artiso",
@@ -1214,7 +1179,8 @@
       ],
       "notes": "Amount is a lower bound: company says more than €3M. Led by Criteria Venture Tech.",
       "amountQualifier": "more than",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "es-linkener",
@@ -1241,58 +1207,8 @@
         }
       ],
       "notes": "Klima led; GoHub continued. José Ignacio Ruiz is current CEO, not established as founder; avoid conflation.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "es-qilimanjaro",
-      "name": "Qilimanjaro Quantum Tech",
-      "country": "Spain",
-      "sector": "Quantum",
-      "description": "Quantum computers using superconducting qubits with integrated software.",
-      "stage": "Series A",
-      "announcementDate": "2026-10-14",
-      "amount": 19600000,
-      "currency": "EUR",
-      "usdAmount": null,
-      "fundingType": "equity",
-      "fundingSource": {
-        "title": "Qilimanjaro announces €19.6M first close",
-        "url": "https://qilimanjaro.tech/qilimanjaro-quantum-tech-announces-a-nearly-e20-million-first-close-of-its-series-a-led-by-indra-group/"
-      },
-      "founders": [
-        {
-          "name": "Pol Forn-Díaz",
-          "role": "Co-founder",
-          "bio": "Scientist and member of the five-person founding team.",
-          "sourceUrl": "https://www.barcinno.com/barcinno-startup-interview-4yfn24-award-winners-qilimanjaro-quantum-tech/"
-        },
-        {
-          "name": "José Ignacio Latorre",
-          "role": "Co-founder",
-          "bio": "Scientist and member of the five-person founding team.",
-          "sourceUrl": "https://www.barcinno.com/barcinno-startup-interview-4yfn24-award-winners-qilimanjaro-quantum-tech/"
-        },
-        {
-          "name": "Artur García",
-          "role": "Co-founder",
-          "bio": "Scientist and member of the five-person founding team.",
-          "sourceUrl": "https://www.barcinno.com/barcinno-startup-interview-4yfn24-award-winners-qilimanjaro-quantum-tech/"
-        },
-        {
-          "name": "Victor Canivell",
-          "role": "Co-founder",
-          "bio": "Entrepreneur and company strategy leader.",
-          "sourceUrl": "https://www.barcinno.com/barcinno-startup-interview-4yfn24-award-winners-qilimanjaro-quantum-tech/"
-        },
-        {
-          "name": "Jordi Blasco",
-          "role": "Co-founder",
-          "bio": "Business and legal administration specialist.",
-          "sourceUrl": "https://www.barcinno.com/barcinno-startup-interview-4yfn24-award-winners-qilimanjaro-quantum-tech/"
-        }
-      ],
-      "notes": "First close only, led by Indra Group with SETT support. €19.6M is not the final expected round. Sector AI is broad dashboard mapping; actual vertical is quantum computing.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "es-fitnesskpi",
@@ -1325,7 +1241,8 @@
         }
       ],
       "notes": "Public coverage varies between seed, Series A and unnamed round. Stage retained undisclosed. Encomenda and Angels Capital identified. Funding evidence currently secondary.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "es-yk",
@@ -1358,7 +1275,8 @@
         }
       ],
       "notes": "Spain-based parent YK Robotics SL owns Italian subsidiary. Draper B1 and First Drop co-led.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "es-hawk",
@@ -1397,7 +1315,8 @@
         }
       ],
       "notes": "Inveready led with EIC Fund and Basque Fund. Founder names sourced; current CEO Fernando Aguirre is not conflated with founders.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "ch-enact",
@@ -1424,7 +1343,8 @@
         }
       ],
       "notes": "Backed by redalpine, Notion Capital, firstminute capital and named technology angels. Primary investor links located via Robotics Weekly but not read.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "ch-atlas",
@@ -1457,7 +1377,8 @@
         }
       ],
       "notes": "Only $10M current seed counted. An additional previously unannounced $2.5M pre-seed is disclosed but not double-counted as current-period new funding.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "ch-nouscom",
@@ -1502,7 +1423,8 @@
         }
       ],
       "notes": "Company itself states USD equivalent. Founding team also included Riccardo Cortese, who died in 2017; not a current founder executive.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "ch-sonexos",
@@ -1529,7 +1451,8 @@
         }
       ],
       "notes": "Valquest Partners and Bosch Ventures. Some secondary reports dated Oct26; used Oct21 report. Actual vertical acoustics/deeptech; broad sector mapping Climate Tech is editorial.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "ch-avaisor",
@@ -1562,40 +1485,8 @@
         }
       ],
       "notes": "Funding commitments, not claimed disbursement. Earliest captured report Nov3; Startupticker report Nov4, same week.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "ch-rivero",
-      "name": "Rivero",
-      "country": "Switzerland",
-      "sector": "Fintech",
-      "description": "SaaS tools for payment disputes, fraud recovery and payment-scheme compliance.",
-      "stage": "Strategic investment",
-      "announcementDate": "2026-10-14",
-      "amount": null,
-      "currency": null,
-      "usdAmount": null,
-      "fundingType": "undisclosed",
-      "fundingSource": {
-        "title": "Elevator Ventures invests in Rivero",
-        "url": "https://www.startbase.com/news/raiffeisen-investor-elevator-ventures-steigt-bei-schweizer-fintech-rivero-ein"
-      },
-      "founders": [
-        {
-          "name": "Thomas Müller",
-          "role": "Co-founder and CEO",
-          "bio": "Former chief information security officer at a Swiss card issuer; security and software background.",
-          "sourceUrl": "https://www.fintechprofile.com/thomas-muller-ceo-co-founder-rivero/"
-        },
-        {
-          "name": "Fatemeh Nikayin",
-          "role": "Co-founder and Chief Growth Officer",
-          "bio": "Payments and research background with banking-digitalisation consulting experience.",
-          "sourceUrl": "https://rivero.tech/about-us"
-        }
-      ],
-      "notes": "New strategic investment amount undisclosed. Do not recycle $7M 2024 Series A as a 2026 amount.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "ch-avea",
@@ -1622,7 +1513,8 @@
         }
       ],
       "notes": "Investment by athlete Lara Gut-Behrami, undisclosed amount. Prior historic $2.2M round is not this announcement.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "ch-candi",
@@ -1649,34 +1541,8 @@
         }
       ],
       "notes": "Zurich-headquartered company, projects in India. Project financing facility, not venture equity; exclude from equity totals.",
-      "researchedAt": "2026-11-11"
-    },
-    {
-      "id": "ch-kaex",
-      "name": "KA-EX",
-      "country": "Switzerland",
-      "sector": "Wellness",
-      "description": "Performance and recovery nutritional supplements.",
-      "stage": "Strategic investment",
-      "announcementDate": "2026-10-15",
-      "amount": null,
-      "currency": null,
-      "usdAmount": null,
-      "fundingType": "undisclosed",
-      "fundingSource": {
-        "title": "KA-EX names Belinda Bencic investor and ambassador",
-        "url": "https://www.bevnet.com/pr/2026/10/15/swiss-supplement-innovator-kaex-names-swiss-tennis-star-olympic-gold-medalist-belinda-bencic-brand-ambassador-and-investor"
-      },
-      "founders": [
-        {
-          "name": "Pedro Schmidt",
-          "role": "Founder and CEO",
-          "bio": "ETH Zurich-trained pharmaceutical scientist who founded the supplement brand.",
-          "sourceUrl": "https://www.bevnet.com/pr/2026/10/15/swiss-supplement-innovator-kaex-names-swiss-tennis-star-olympic-gold-medalist-belinda-bencic-brand-ambassador-and-investor"
-        }
-      ],
-      "notes": "Company-issued press release. Amount not disclosed. Swiss brand with US business; portfolio category is wellness rather than regulated medical technology.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
     },
     {
       "id": "ch-jivita",
@@ -1703,34 +1569,170 @@
         }
       ],
       "notes": "Hirslanden and EGK stakes undisclosed. Report dated Oct23, later Startupticker report Oct27; use earliest captured publication. Service company, not assumed software startup.",
-      "researchedAt": "2026-11-11"
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-lightframe-20261110",
+      "name": "Light Frame",
+      "country": "Switzerland",
+      "sector": "Fintech",
+      "description": "Cloud-native core banking and portfolio-management software for private banks and wealth managers.",
+      "stage": "Seed",
+      "announcementDate": "2026-11-10",
+      "amount": 5100000,
+      "currency": "USD",
+      "usdAmount": 5100000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Light Frame raises $5.1 million to modernise private banking technology",
+        "url": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+      },
+      "founders": [
+        {
+          "name": "Schuyler Weiss",
+          "role": "Co-founder and CEO",
+          "bio": "Previously founded and led Alpian, a Swiss cloud-native private bank.",
+          "sourceUrl": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+        },
+        {
+          "name": "Mathieu Clément",
+          "role": "Co-founder",
+          "bio": "Previously served as Alpian chief operating and chief investment officer.",
+          "sourceUrl": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+        },
+        {
+          "name": "Philippe Kernevez",
+          "role": "Co-founder",
+          "bio": "Technologist named in the company founding team; further career details not captured.",
+          "sourceUrl": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+        },
+        {
+          "name": "Gregory Bataille",
+          "role": "Co-founder",
+          "bio": "Technologist named in the company founding team; further career details not captured.",
+          "sourceUrl": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+        }
+      ],
+      "notes": "Company-issued announcement dated Nov10. Fortino Ventures led; Sidekick Partners, Tenity, Chamaeleon, AltaIR and existing investors participated. Offices in Lausanne and Newport, Rhode Island; Switzerland assignment follows the company announcement and Swiss legal entity.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "ch-inverto-20261111",
+      "name": "Inverto Earth",
+      "country": "Switzerland",
+      "sector": "Climate Tech",
+      "description": "Coastal restoration technology combining ecological site analysis, robotic planting and digital monitoring.",
+      "stage": "Seed",
+      "announcementDate": "2026-11-11",
+      "amount": 2400000,
+      "currency": "USD",
+      "usdAmount": 2400000,
+      "amountQualifier": "nearly",
+      "fundingType": "mixed",
+      "fundingSource": {
+        "title": "Inverto Earth secures nearly USD2.4M in equity and public innovation funding",
+        "url": "https://www.inverto.earth/funding-2026"
+      },
+      "founders": [
+        {
+          "name": "Jürg Germann",
+          "role": "Co-founder and CEO",
+          "bio": "Co-founded Inverto Earth in 2022 after adapting drones for medical delivery and social-impact projects.",
+          "sourceUrl": "https://www.inverto.earth/about"
+        },
+        {
+          "name": "Cameron Dowd",
+          "role": "Co-founder and CTO",
+          "bio": "Worked with Germann on drone applications before co-founding the coastal-restoration business in 2022.",
+          "sourceUrl": "https://www.inverto.earth/about"
+        }
+      ],
+      "notes": "Company announcement dated Nov11, some news coverage Nov12. Nearly USD2.4M (CHF2M) includes equity and public innovation funding; split not disclosed. Bloom Foundation led seed and Innosuisse provides additional funding. Exclude combined figure from pure equity totals; source amount is approximate, not exact.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "es-durcal-20261109",
+      "name": "Durcal",
+      "country": "Spain",
+      "sector": "Healthtech",
+      "description": "Smartwatch-linked telecare for older adults, with family connectivity and emergency response.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-11-09",
+      "amount": 3000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Durcal closes EUR3M funding round for international expansion",
+        "url": "https://www.europapress.es/economia/noticia-durcal-cierra-ronda-financiacion-tres-millones-expandirse-internacionalmente-20261109144654.html"
+      },
+      "founders": [
+        {
+          "name": "Guillem Viladomat",
+          "role": "Founder",
+          "bio": "Created Alpify, an emergency-location app for outdoor activities, before developing the technology into older-adult telecare.",
+          "sourceUrl": "https://www.thetechdome.com/durcal-raises-3m/"
+        }
+      ],
+      "notes": "Europa Press reports company statement Nov9; no stage specified. Adrián Cheb Terrab is new investor and CFO, while Francesc Lucena is CEO. Neither is labeled founder. Existing shareholders listed in coverage are not assumed to have participated in this round. No unsupported USD conversion.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "research-sweden-stackship-20261111",
+      "name": "Stackship",
+      "country": "Sweden",
+      "sector": "SaaS",
+      "description": "Cloud software enabling organisations to operate digital services on infrastructure they control.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-11-11",
+      "amount": 3800000,
+      "currency": "SEK",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Almi Invest invests in Stackship as part of SEK3.8M financing",
+        "url": "https://www.almi.se/om-almi/media-och-press/almi-invest/2026/almi-invest-investerar-i-stackship-for-okad-kontroll-over-svensk-data/"
+      },
+      "founders": [
+        {
+          "name": "Pontus Hjort",
+          "role": "Co-founder and CEO",
+          "bio": "Systems-development background; co-founded Stackship in Borlänge in 2025.",
+          "sourceUrl": "https://www.almi.se/om-almi/media-och-press/almi-invest/2026/almi-invest-investerar-i-stackship-for-okad-kontroll-over-svensk-data/"
+        },
+        {
+          "name": "Marcus Westin",
+          "role": "Co-founder",
+          "bio": "Co-founded Stackship in 2025; the founders have experience with complex IT environments.",
+          "sourceUrl": "https://www.almi.se/om-almi/media-och-press/almi-invest/2026/almi-invest-investerar-i-stackship-for-okad-kontroll-over-svensk-data/"
+        }
+      ],
+      "notes": "Almi Invest commits SEK1.25M within the total SEK3.8M round alongside private investors; count the total once. Publication date November11 is shown in Almi’s news listing and contemporaneous coverage at https://techindex.se/artikel/stackship-tar-in-3-8-miljoner-for-alternativ-till-molnjattarna-1563 . The earlier April investment is not added. Announcement basis; cash-disbursement date not established. No specific funding stage is assigned by the investor release.",
+      "researchedAt": "2026-11-21"
     }
   ],
   "gaps": [
-    "Ten company equity-funding records found within the reporting window; MP Space requires an additional Space sector category.",
-    "Country qualifies in week Oct12–18 on RedOwl's explicitly reported rounded US$3.7M alone. Other weekly USD totals require sourced FX conversion or additional source-reported equivalents; missing USD values must not become zero.",
-    "Weekly observed AUD equity amounts for these selected records: Oct12–18 A$20.8M; Oct19–25 A$23M; Oct26–Nov1 A$30M; Nov2–8 A$9.75M. These are sums of selected records, not national market totals.",
-    "Amounts use announcement/publication dates, not claimed cash receipt dates. Company close dates are generally unavailable.",
-    "Some founder profiles have only a verified role and company history; education and previous employment are deliberately not invented.",
-    "Government grants and unspecified university co-investments were excluded from this equity-only selection.",
-    "Hardt exact funding amount is undisclosed; exclude from sums. Country still qualifies from separately disclosed rounds.",
-    "FLTRD amount is over €500K; amount field is disclosed lower bound.",
-    "Learned and ParkMundo contain bank/growth financing with undisclosed instrument split; classify mixed, exclude from equity-only totals.",
-    "Return €835M is portfolio/project finance, not VC equity.",
-    "MucoLife is a government grant; keep separate from venture investment.",
-    "Some founders have sourced role-only profiles rather than full professional biographies; founder lists may be incomplete.",
-    "Several aggregator dates differ from primary/earliest reviewed news; per-record notes explain choices.",
-    "National weekly totals require additional comprehensive capture beyond these selected 10 companies per country.",
-    "Spain has 10 sourced profiles. Country weekly qualification proven by ALLOX $10.5M equity in Oct26-Nov1; other EUR rounds require an explicit FX policy for USD totals.",
-    "Switzerland has 10 sourced financing profiles, including four undisclosed strategic investments and one debt facility. Equity alone includes Enact $30M and Nouscom $135M equivalent, qualifying week Oct19-Oct25.",
-    "Founders are not exhaustive: biographies intentionally limited to sourced professional information. Some founder entries have roles only and explicit biography gaps.",
-    "No nationwide comprehensive weekly coverage. Four-week observed totals are sums of this selected cohort, not complete country totals.",
-    "No guessed USD conversions. Original currencies retained; usdAmount is only provided when source explicitly states USD.",
-    "Some announcement dates differ across outlets; earliest captured dates used except Talky whose EU-Startups report Oct30 is used. Same-round duplicates must not be counted.",
-    "ARTISO amount is more than €3M; stored number is a disclosed lower bound.",
-    "Switzerland Nov2-Nov8 qualification from Candi is debt-only; the cohort does not establish equity-only threshold in every week.",
-    "Switzerland Oct12-Oct18 cohort contains undisclosed investments only; absence of disclosed totals is unknown, not zero.",
-    "Linkener founder evidence is historical; current CEO is José Ignacio Ruiz, not shown as founder.",
-    "Founder sources and funding sources are distinct; secondary directories require additional direct source confirmation before investment decisions."
+    "Ten selected Australian companies in Oct19-Nov15, not an exhaustive national dataset. All selected records are equity announcements; debt and grants are excluded.",
+    "Q-CTRL's US$290M alone establishes observed country funding above US$1M in Nov9-Nov15. Missing USD equivalents remain null; no invented FX conversion.",
+    "Weekly observed original-currency sums: Oct19-Oct25 A$23M; Oct26-Nov1 A$30M; Nov2-Nov8 A$9.75M; Nov9-Nov15 A$27.6M plus US$290M. These mixed-currency facts must not be directly added without sourced FX.",
+    "All seven retained funding URLs were reopened during this refresh. Previously researched founder biographies were retained with their original source links; not every founder link was re-opened in this refresh.",
+    "Publication/announcement date drives the reporting week. Actual cash receipt dates are generally not established.",
+    "Only incremental financing is counted: Metacognition A$5M, not cumulative A$15M; Refilled A$5.6M, not cumulative A$7.5M.",
+    "Funding sources for retained profiles were revisited; previously sourced founder bios retained unless directly corroborated in the refreshed funding material. Founder lists and biographies are not exhaustive.",
+    "Rejected Anna Group Nov10 secondary recap: matching original Breakit article dated Sep23 2026, outside window; recycled coverage is not a new round.",
+    "Watersprint Nov14 secondary article describes a SEK35M share issue datedNov10 but says is raising; completion/proceeds not verified, excluded from raised totals. Source: https://oresundstartups.com/watersprint-raises-e3-million-in-its-second-round-this-year/.",
+    "VectorY financing includes EIB participation alongside a separately disclosed €30M convertible loan; do not claim pure equity or add the loan to the announced total.",
+    "Optics11 page metadata Nov8 conflicts with Nov9 release body dateline; Nov9 is used as announcement date.",
+    "Retained17 profiles from the earlier sourced snapshot because announcement dates remain within Oct19-Nov15. Their detailed source and founder biographies were not all independently re-audited in this refresh; retainedFromResearchDate records that provenance.",
+    "Replaced expired Oct14 Qilimanjaro, Oct14 Rivero and Oct15 KA-EX with Durcal(Nov9), Light Frame(Nov10), Inverto Earth(Nov11).",
+    "Country totals are observed selected-cohort announcement totals, not comprehensive national markets; unknown coverage must not be rendered as zero.",
+    "Inverto Earth nearlyUSD2.4M includes equity and public innovation funding with no split; preserve mixed and amountQualifier nearly.",
+    "KandouAI225M Nov13 lead was rejected because its company-issued announcement dates the same round to Mar23,2026.",
+    "Spain newweek Durcal amount isEUR3M with no source-stated USD equivalent; require explicit FX policy or retain original currency.",
+    "Only current-period funding announcements counted; dates represent announcements rather than funding cash-disbursement dates.",
+    "Existing gaps remain: some founder profiles give only sourced roles; amount lower bounds and undisclosed investment sizes stay explicit.",
+    "Parent research added Stackship SEK3.8M equity from Almi Invest, November11, replacing the undisclosed Standas selection. Sweden now has ten profiles and one priced latest-week observation, which is below USD1M; earlier observed weeks establish country qualification. All amounts remain partial-cohort totals, not national totals.",
+    "Fixed November6 ECB FX retained from the previous report to avoid introducing exchange-rate changes into the weekly comparison. All carried-forward profiles disclose provenance; a new snapshot date does not imply every biography was independently re-audited."
   ]
 }

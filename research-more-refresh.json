@@ -1,0 +1,714 @@
+{
+  "researchedAt": "2026-11-21",
+  "windowStart": "2026-10-19",
+  "windowEnd": "2026-11-15",
+  "records": [
+    {
+      "id": "es-kabilio",
+      "name": "Kabilio",
+      "country": "Spain",
+      "sector": "Fintech",
+      "description": "AI software for accounting firms and their small-business clients.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-11-05",
+      "amount": 10000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Kabilio raises €10M for accounting automation",
+        "url": "https://thenextweb.com/news/kabilio-raises-e10m-to-bring-ai-agents-to-accounting-firms"
+      },
+      "founders": [
+        {
+          "name": "Jose Ojeda",
+          "role": "Co-founder and co-CEO",
+          "bio": "Previously worked at McKinsey, Rocket Internet and 011h.",
+          "sourceUrl": "https://cincodias.elpais.com/companias/2025-11-05/la-espanola-kabilio-levanta-cuatro-millones-en-una-ronda-pre-seed-para-su-ia-de-automatizacion-de-procesos-contables-y-fiscales.html"
+        },
+        {
+          "name": "Álex Valls",
+          "role": "Co-founder and co-CEO",
+          "bio": "Previously worked at Social Point, Exoticca and 011h.",
+          "sourceUrl": "https://cincodias.elpais.com/companias/2025-11-05/la-espanola-kabilio-levanta-cuatro-millones-en-una-ronda-pre-seed-para-su-ia-de-automatizacion-de-procesos-contables-y-fiscales.html"
+        }
+      ],
+      "notes": "Picus Capital and Visionaries led; CDTI participated. Stage not consistently named in primary reporting; no guessed USD.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "es-titan",
+      "name": "Titan OS",
+      "country": "Spain",
+      "sector": "SaaS",
+      "description": "Smart-TV operating system and connected-TV advertising platform.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-11-04",
+      "amount": 46000000,
+      "currency": "USD",
+      "usdAmount": 46000000,
+      "fundingType": "mixed",
+      "fundingSource": {
+        "title": "Titan OS announces $46M equity and credit financing",
+        "url": "https://www.einnews.com/pr_news/954494228/titan-os-reach-110m-funding-with-funds-and-accounts-managed-by-blackrock-joining-highland-and-mangrove"
+      },
+      "founders": [
+        {
+          "name": "Jacinto Roca",
+          "role": "Founder",
+          "bio": "Previously founded Wuaki.tv, acquired by Rakuten.",
+          "sourceUrl": "https://www.einnews.com/pr_news/954494228/titan-os-reach-110m-funding-with-funds-and-accounts-managed-by-blackrock-joining-highland-and-mangrove"
+        },
+        {
+          "name": "Timothy Edwards",
+          "role": "Co-founder",
+          "bio": "Member of Titan OS founding team.",
+          "sourceUrl": "https://www.einnews.com/pr_news/954494228/titan-os-reach-110m-funding-with-funds-and-accounts-managed-by-blackrock-joining-highland-and-mangrove"
+        },
+        {
+          "name": "Miquel Barba",
+          "role": "Co-founder",
+          "bio": "Member of Titan OS founding team.",
+          "sourceUrl": "https://www.einnews.com/pr_news/954494228/titan-os-reach-110m-funding-with-funds-and-accounts-managed-by-blackrock-joining-highland-and-mangrove"
+        },
+        {
+          "name": "Tobias Pfalzgraff",
+          "role": "Co-founder",
+          "bio": "Member of Titan OS founding team.",
+          "sourceUrl": "https://www.einnews.com/pr_news/954494228/titan-os-reach-110m-funding-with-funds-and-accounts-managed-by-blackrock-joining-highland-and-mangrove"
+        }
+      ],
+      "notes": "Company-issued release. Mix of equity from Highland Europe and Mangrove and BlackRock-managed credit facility; split undisclosed; exclude from pure equity totals.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "es-talky",
+      "name": "Talky Labs",
+      "country": "Spain",
+      "sector": "Fintech",
+      "description": "AI accounting platform that learns company-specific booking criteria.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-30",
+      "amount": 1500000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Talky announces €1.5M pre-seed",
+        "url": "https://www.eu-startups.com/2026/10/madrids-talky-raises-e1-5-million-to-teach-ai-the-unwritten-rules-of-accounting/"
+      },
+      "founders": [
+        {
+          "name": "Jorge Beamonte",
+          "role": "Co-founder and CEO",
+          "bio": "Co-founded the Madrid accounting-AI company in 2025.",
+          "sourceUrl": "https://www.eu-startups.com/2026/10/madrids-talky-raises-e1-5-million-to-teach-ai-the-unwritten-rules-of-accounting/"
+        },
+        {
+          "name": "Maximilian Letón",
+          "role": "Co-founder and COO",
+          "bio": "Co-founded the company in 2025 and leads operations.",
+          "sourceUrl": "https://www.eu-startups.com/2026/10/madrids-talky-raises-e1-5-million-to-teach-ai-the-unwritten-rules-of-accounting/"
+        }
+      ],
+      "notes": "Announcement date is reporting date; financing closed in September. Earlier Spanish coverage dated October 29; same ISO week, not a second round.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "es-allox",
+      "name": "ALLOX",
+      "country": "Spain",
+      "sector": "Biotech",
+      "description": "Experimental biophysics and AI platform for allosteric drug discovery.",
+      "stage": "Seed",
+      "announcementDate": "2026-10-29",
+      "amount": 10500000,
+      "currency": "USD",
+      "usdAmount": 10500000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "ALLOX closes $10.5M seed financing",
+        "url": "https://www.allox.bio/news/allox-closes-105m-seed-financing-and-appoints-morten-graugaard-as-chair-to-scale-allosteric-drug-discovery-platform-and-build-pipeline"
+      },
+      "founders": [
+        {
+          "name": "Júlia Domingo",
+          "role": "Co-founder and CEO",
+          "bio": "Biologist and bioinformatician; co-inventor of ALLOX experimental technology.",
+          "sourceUrl": "https://www.allox.bio/"
+        },
+        {
+          "name": "André Faure",
+          "role": "Co-founder",
+          "bio": "Named among the biotechnology company founding team.",
+          "sourceUrl": "https://svtr.ai/orgs/allox?lang=en"
+        },
+        {
+          "name": "Pablo Baeza Centurión",
+          "role": "Co-founder",
+          "bio": "Named among the biotechnology company founding team.",
+          "sourceUrl": "https://svtr.ai/orgs/allox?lang=en"
+        },
+        {
+          "name": "Ben Lehner",
+          "role": "Co-founder",
+          "bio": "Named among the biotechnology company founding team.",
+          "sourceUrl": "https://svtr.ai/orgs/allox?lang=en"
+        }
+      ],
+      "notes": "Asabys led, CDTI and ICF participated. Company gives equivalent €9.4M. This is allox.bio, not the unrelated crypto platform allox.ai.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "es-artiso",
+      "name": "ARTISO",
+      "country": "Spain",
+      "sector": "AI",
+      "description": "AI workflow platform for fashion design, product development and campaigns.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-28",
+      "amount": 3000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "ARTISO raises more than €3M pre-seed",
+        "url": "https://www.artiso.ai/news/artiso-pre-seed-round"
+      },
+      "founders": [
+        {
+          "name": "Sarah Iglesias Hiller",
+          "role": "Co-founder and CEO",
+          "bio": "Former Mango executive who led creative teams.",
+          "sourceUrl": "https://www.artiso.ai/news/artiso-pre-seed-round"
+        },
+        {
+          "name": "Lucas Pastur Romay",
+          "role": "Co-founder and CPO",
+          "bio": "Leads product for the fashion workflow platform.",
+          "sourceUrl": "https://www.artiso.ai/news/artiso-pre-seed-round"
+        },
+        {
+          "name": "Matthias Brenninkmeijer",
+          "role": "Co-founder and CTO",
+          "bio": "Leads the platform technology and AI-agent approach.",
+          "sourceUrl": "https://www.artiso.ai/news/artiso-pre-seed-round"
+        }
+      ],
+      "notes": "Amount is a lower bound: company says more than €3M. Led by Criteria Venture Tech.",
+      "amountQualifier": "more than",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "es-linkener",
+      "name": "Linkener",
+      "country": "Spain",
+      "sector": "Climate Tech",
+      "description": "Energy-metering and analytics platform for managing business consumption and bills.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-10-19",
+      "amount": 7500000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Linkener closes €7.5M equity round",
+        "url": "https://cincodias.elpais.com/companias/2026-10-19/linkener-levanta-75-millones-en-una-ronda-liderada-por-el-fondo-de-alantra-y-enagas-para-su-tecnologia-energetica.html"
+      },
+      "founders": [
+        {
+          "name": "Sergio Ferrer",
+          "role": "Founder",
+          "bio": "Identified as founder and director in a Valencia entrepreneurship conference programme; current role not verified.",
+          "sourceUrl": "https://ceeivalencia.emprenemjunts.es/?n=15725&op=14"
+        }
+      ],
+      "notes": "Klima led; GoHub continued. José Ignacio Ruiz is current CEO, not established as founder; avoid conflation.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "es-fitnesskpi",
+      "name": "FitnessKPI",
+      "country": "Spain",
+      "sector": "SaaS",
+      "description": "Business intelligence and AI analytics for gyms and fitness chains.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-10-29",
+      "amount": 1300000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "FitnessKPI raises €1.3M",
+        "url": "https://fractionalcmoboard.com/just-raised/fitnesskpi"
+      },
+      "founders": [
+        {
+          "name": "Pablo Viñaspre",
+          "role": "Co-founder and CEO",
+          "bio": "Fitness-industry operator leading the analytics software company.",
+          "sourceUrl": "https://venturemap.es/firm/2258"
+        },
+        {
+          "name": "Isabel Vega Villegas",
+          "role": "Co-founder and Growth Manager",
+          "bio": "Leads growth for the fitness analytics business; interviewed by integration partner Resamania.",
+          "sourceUrl": "https://resamania.co.uk/blog/fitnesskpi-interview/"
+        }
+      ],
+      "notes": "Public coverage varies between seed, Series A and unnamed round. Stage retained undisclosed. Encomenda and Angels Capital identified. Funding evidence currently secondary.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "es-yk",
+      "name": "YK-Robotics",
+      "country": "Spain",
+      "sector": "Robotics",
+      "description": "Natural-language programming software for industrial robotic cells.",
+      "stage": "Seed",
+      "announcementDate": "2026-10-29",
+      "amount": 1000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "YK-Robotics raises €1M seed",
+        "url": "https://www.yk-robotics.com/seed-round-2026"
+      },
+      "founders": [
+        {
+          "name": "Joan Ortega Alcaide",
+          "role": "Co-founder and CEO",
+          "bio": "Engineer and mathematician; doctorate and prior surgical-robotics research.",
+          "sourceUrl": "https://www.yk-robotics.com/seed-round-2026"
+        },
+        {
+          "name": "Marco Guadagni",
+          "role": "Co-founder and CTO",
+          "bio": "Robotics engineer and former technical director serving automotive robotics customers.",
+          "sourceUrl": "https://www.yk-robotics.com/seed-round-2026"
+        }
+      ],
+      "notes": "Spain-based parent YK Robotics SL owns Italian subsidiary. Draper B1 and First Drop co-led.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "es-hawk",
+      "name": "HAWK Biosystems",
+      "country": "Spain",
+      "sector": "Biotech",
+      "description": "Precision oncology diagnostics measuring protein interactions in tumour tissue.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-10-22",
+      "amount": 3500000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "HAWK Biosystems closes €3.5M round",
+        "url": "https://www.hawkbiosystems.com/news/hawk-biosystems-closes-e3-5-million-round-to-accelerate-international-expansion-and-bring-its-precision-cancer-diagnostics-technology-to-the-clinic-in-2027/"
+      },
+      "founders": [
+        {
+          "name": "Peter J. Parker",
+          "role": "Co-founder",
+          "bio": "Named as a founder in the BME company record; detailed career profile not captured.",
+          "sourceUrl": "https://www.bolsasymercados.es/es/educacion/entorno-pre-mercado/empresas-y-startups/hawk-biosystems.html"
+        },
+        {
+          "name": "Antonio Parente",
+          "role": "Co-founder",
+          "bio": "Named as a founder in the BME company record; detailed career profile not captured.",
+          "sourceUrl": "https://www.bolsasymercados.es/es/educacion/entorno-pre-mercado/empresas-y-startups/hawk-biosystems.html"
+        },
+        {
+          "name": "Antonio Ferrer",
+          "role": "Co-founder",
+          "bio": "Named as a founder in the BME company record; detailed career profile not captured.",
+          "sourceUrl": "https://www.bolsasymercados.es/es/educacion/entorno-pre-mercado/empresas-y-startups/hawk-biosystems.html"
+        }
+      ],
+      "notes": "Inveready led with EIC Fund and Basque Fund. Founder names sourced; current CEO Fernando Aguirre is not conflated with founders.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-enact",
+      "name": "Enact Intelligence",
+      "country": "Switzerland",
+      "sector": "Robotics",
+      "description": "Physical AI giving robots force and touch information from their actuators.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-10-22",
+      "amount": 30000000,
+      "currency": "USD",
+      "usdAmount": 30000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Enact announces $30M pre-seed",
+        "url": "https://mekawire.com/news/enact-30m-pre-seed-zurich-force-touch-robot-dexterity-yann-lecun-redalpine-notion-firstminute-20261022"
+      },
+      "founders": [
+        {
+          "name": "Manuel Yves Galliker",
+          "role": "Founder and CEO",
+          "bio": "Previously worked on 1X NEO humanoid software and at Physical Intelligence.",
+          "sourceUrl": "https://robotics.farantzos.com/companies/enact-intelligence/"
+        }
+      ],
+      "notes": "Backed by redalpine, Notion Capital, firstminute capital and named technology angels. Primary investor links located via Robotics Weekly but not read.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-atlas",
+      "name": "Atlas Bio",
+      "country": "Switzerland",
+      "sector": "Biotech",
+      "description": "AI foundation models for simulating clinical responses in drug development.",
+      "stage": "Seed",
+      "announcementDate": "2026-10-27",
+      "amount": 10000000,
+      "currency": "USD",
+      "usdAmount": 10000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Atlas Bio announces $10M seed and prior pre-seed",
+        "url": "https://firstwordpharma.com/story/8280580"
+      },
+      "founders": [
+        {
+          "name": "Simon Romanski",
+          "role": "Co-founder and CEO",
+          "bio": "Previously led machine learning teams at understand AI; studied at KIT, EPFL and Stanford.",
+          "sourceUrl": "https://atlas.bio/"
+        },
+        {
+          "name": "Sebastian Bayer",
+          "role": "Co-founder and CTO",
+          "bio": "Previously led language-model research at Google and worked on autonomous-driving perception.",
+          "sourceUrl": "https://atlas.bio/"
+        }
+      ],
+      "notes": "Only $10M current seed counted. An additional previously unannounced $2.5M pre-seed is disclosed but not double-counted as current-period new funding.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-nouscom",
+      "name": "Nouscom",
+      "country": "Switzerland",
+      "sector": "Biotech",
+      "description": "Clinical-stage neoantigen-targeted cancer immunotherapies.",
+      "stage": "Series D",
+      "announcementDate": "2026-10-19",
+      "amount": 120000000,
+      "currency": "EUR",
+      "usdAmount": 135000000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Nouscom raises €120M ($135M) Series D",
+        "url": "https://nouscom.com/2026/10/19/nouscom-raises-e120-million-135-million-in-oversubscribed-series-d-financing-and-will-present-long-term-cancer-interception-clinical-data-in-lynch-syndrome-carriers-at-esmo/"
+      },
+      "founders": [
+        {
+          "name": "Alfredo Nicosia",
+          "role": "Co-founder",
+          "bio": "Former Nouscom CEO and Okairos chief scientific officer; vaccine-development experience.",
+          "sourceUrl": "https://nouscom.com/about/"
+        },
+        {
+          "name": "Antonella Folgori",
+          "role": "Co-founder",
+          "bio": "Previously co-founded Okairos and led immunology research.",
+          "sourceUrl": "https://nouscom.com/about/"
+        },
+        {
+          "name": "Stefano Colloca",
+          "role": "Co-founder",
+          "bio": "Previously co-founded Okairos and led vector-development activities.",
+          "sourceUrl": "https://nouscom.com/about/"
+        },
+        {
+          "name": "Cinzia Traboni",
+          "role": "Co-founder",
+          "bio": "Regulatory and R&D experience at Nouscom and previously Okairos.",
+          "sourceUrl": "https://nouscom.com/about/"
+        }
+      ],
+      "notes": "Company itself states USD equivalent. Founding team also included Riccardo Cortese, who died in 2017; not a current founder executive.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-sonexos",
+      "name": "Sonexos",
+      "country": "Switzerland",
+      "sector": "Deeptech",
+      "description": "Plasma-based active noise-control technology for industrial products.",
+      "stage": "Pre-Series A",
+      "announcementDate": "2026-10-21",
+      "amount": 5000000,
+      "currency": "CHF",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Sonexos raises CHF5M",
+        "url": "https://www.startup.eu/investments/sonexos-sa-5-m-10-2026"
+      },
+      "founders": [
+        {
+          "name": "Mark Donaldson",
+          "role": "Founder and CEO",
+          "bio": "Leads commercialization of plasma-based noise-control technology.",
+          "sourceUrl": "https://www.startup.eu/investments/sonexos-sa-5-m-10-2026"
+        }
+      ],
+      "notes": "Valquest Partners and Bosch Ventures. Some secondary reports dated Oct26; used Oct21 report. Actual vertical acoustics/deeptech; broad sector mapping Climate Tech is editorial.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-avaisor",
+      "name": "avaisor",
+      "country": "Switzerland",
+      "sector": "Healthtech",
+      "description": "Platform capturing surgeons’ decision reasoning in interactive knowledge avatars.",
+      "stage": "Pre-Seed",
+      "announcementDate": "2026-11-03",
+      "amount": 488000,
+      "currency": "CHF",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "avaisor obtains CHF488K pre-seed commitments",
+        "url": "https://www.moneycab.com/finanz/avaisor-sichert-sich-chf-488000-pre-seed-finanzierung/"
+      },
+      "founders": [
+        {
+          "name": "Yabin Wu",
+          "role": "Co-founder and CEO",
+          "bio": "Leads the surgical-knowledge platform; founder status independently reported by Evertrace.",
+          "sourceUrl": "https://www.evertrace.ai/blog-post/avaisor-chf-488k-before-the-round"
+        },
+        {
+          "name": "Dmitriy Alexeev",
+          "role": "Co-founder",
+          "bio": "Named in the public founder record; detailed career biography not captured.",
+          "sourceUrl": "https://www.evertrace.ai/blog-post/avaisor-chf-488k-before-the-round"
+        }
+      ],
+      "notes": "Funding commitments, not claimed disbursement. Earliest captured report Nov3; Startupticker report Nov4, same week.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-avea",
+      "name": "AVEA Life",
+      "country": "Switzerland",
+      "sector": "Wellness",
+      "description": "Longevity-oriented nutritional supplements.",
+      "stage": "Strategic investment",
+      "announcementDate": "2026-10-20",
+      "amount": null,
+      "currency": null,
+      "usdAmount": null,
+      "fundingType": "undisclosed",
+      "fundingSource": {
+        "title": "Lara Gut-Behrami invests in AVEA",
+        "url": "https://newsforagent.com/news/2026-10-20/avea-life-lara-gut-behrami-joins"
+      },
+      "founders": [
+        {
+          "name": "Sophie Chabloz",
+          "role": "Co-founder and Chief Science Officer",
+          "bio": "ETH Zurich MSc in food science, nutrition and health; prior FMCG industry experience.",
+          "sourceUrl": "https://avea-life.com/fr/pages/our-team-sophie-chabloz"
+        }
+      ],
+      "notes": "Investment by athlete Lara Gut-Behrami, undisclosed amount. Prior historic $2.2M round is not this announcement.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-candi",
+      "name": "Candi Solar",
+      "country": "Switzerland",
+      "sector": "Climate Tech",
+      "description": "Distributed solar and battery-storage projects for commercial and industrial customers.",
+      "stage": "Debt facility",
+      "announcementDate": "2026-11-05",
+      "amount": 50000000,
+      "currency": "USD",
+      "usdAmount": 50000000,
+      "fundingType": "debt",
+      "fundingSource": {
+        "title": "Pentagreen and Candi announce $50M financing partnership",
+        "url": "https://www.pentagreen.com/pentagreen-capital-and-candi-solar-announce-a-50-million-usd-financing-partnership-for-400-mw-of-solar-and-battery-storage-projects-in-india"
+      },
+      "founders": [
+        {
+          "name": "Fabio Eucalipto",
+          "role": "Co-founder and Director",
+          "bio": "Leads development of the company’s commercial solar model and growth partnerships.",
+          "sourceUrl": "https://www.pentagreen.com/pentagreen-capital-and-candi-solar-announce-a-50-million-usd-financing-partnership-for-400-mw-of-solar-and-battery-storage-projects-in-india"
+        }
+      ],
+      "notes": "Zurich-headquartered company, projects in India. Project financing facility, not venture equity; exclude from equity totals.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-jivita",
+      "name": "JIVITA",
+      "country": "Switzerland",
+      "sector": "Healthtech",
+      "description": "Integrative and complementary medicine services in inpatient hospital care.",
+      "stage": "Strategic investment",
+      "announcementDate": "2026-10-23",
+      "amount": null,
+      "currency": null,
+      "usdAmount": null,
+      "fundingType": "undisclosed",
+      "fundingSource": {
+        "title": "Hirslanden takes a stake in JIVITA",
+        "url": "https://www.medinside.ch/de/hirslanden-steigt-bei-komplementaer-startup-ein-20261022"
+      },
+      "founders": [
+        {
+          "name": "Isabelle Bietenholz-Lieger",
+          "role": "Founder and CEO",
+          "bio": "Complementary therapist and nutrition adviser who founded the business in 2019.",
+          "sourceUrl": "https://www.medinside.ch/de/hirslanden-steigt-bei-komplementaer-startup-ein-20261022"
+        }
+      ],
+      "notes": "Hirslanden and EGK stakes undisclosed. Report dated Oct23, later Startupticker report Oct27; use earliest captured publication. Service company, not assumed software startup.",
+      "researchedAt": "2026-11-21",
+      "retainedFromResearchDate": "2026-11-11"
+    },
+    {
+      "id": "ch-lightframe-20261110",
+      "name": "Light Frame",
+      "country": "Switzerland",
+      "sector": "Fintech",
+      "description": "Cloud-native core banking and portfolio-management software for private banks and wealth managers.",
+      "stage": "Seed",
+      "announcementDate": "2026-11-10",
+      "amount": 5100000,
+      "currency": "USD",
+      "usdAmount": 5100000,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Light Frame raises $5.1 million to modernise private banking technology",
+        "url": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+      },
+      "founders": [
+        {
+          "name": "Schuyler Weiss",
+          "role": "Co-founder and CEO",
+          "bio": "Previously founded and led Alpian, a Swiss cloud-native private bank.",
+          "sourceUrl": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+        },
+        {
+          "name": "Mathieu Clément",
+          "role": "Co-founder",
+          "bio": "Previously served as Alpian chief operating and chief investment officer.",
+          "sourceUrl": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+        },
+        {
+          "name": "Philippe Kernevez",
+          "role": "Co-founder",
+          "bio": "Technologist named in the company founding team; further career details not captured.",
+          "sourceUrl": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+        },
+        {
+          "name": "Gregory Bataille",
+          "role": "Co-founder",
+          "bio": "Technologist named in the company founding team; further career details not captured.",
+          "sourceUrl": "https://www.lightframe.tech/press-release/light-frame-raises-5-1-million-to-modernise-private-banking-technology"
+        }
+      ],
+      "notes": "Company-issued announcement dated Nov10. Fortino Ventures led; Sidekick Partners, Tenity, Chamaeleon, AltaIR and existing investors participated. Offices in Lausanne and Newport, Rhode Island; Switzerland assignment follows the company announcement and Swiss legal entity.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "ch-inverto-20261111",
+      "name": "Inverto Earth",
+      "country": "Switzerland",
+      "sector": "Climate Tech",
+      "description": "Coastal restoration technology combining ecological site analysis, robotic planting and digital monitoring.",
+      "stage": "Seed",
+      "announcementDate": "2026-11-11",
+      "amount": 2400000,
+      "currency": "USD",
+      "usdAmount": 2400000,
+      "amountQualifier": "nearly",
+      "fundingType": "mixed",
+      "fundingSource": {
+        "title": "Inverto Earth secures nearly USD2.4M in equity and public innovation funding",
+        "url": "https://www.inverto.earth/funding-2026"
+      },
+      "founders": [
+        {
+          "name": "Jürg Germann",
+          "role": "Co-founder and CEO",
+          "bio": "Co-founded Inverto Earth in 2022 after adapting drones for medical delivery and social-impact projects.",
+          "sourceUrl": "https://www.inverto.earth/about"
+        },
+        {
+          "name": "Cameron Dowd",
+          "role": "Co-founder and CTO",
+          "bio": "Worked with Germann on drone applications before co-founding the coastal-restoration business in 2022.",
+          "sourceUrl": "https://www.inverto.earth/about"
+        }
+      ],
+      "notes": "Company announcement dated Nov11, some news coverage Nov12. Nearly USD2.4M (CHF2M) includes equity and public innovation funding; split not disclosed. Bloom Foundation led seed and Innosuisse provides additional funding. Exclude combined figure from pure equity totals; source amount is approximate, not exact.",
+      "researchedAt": "2026-11-21"
+    },
+    {
+      "id": "es-durcal-20261109",
+      "name": "Durcal",
+      "country": "Spain",
+      "sector": "Healthtech",
+      "description": "Smartwatch-linked telecare for older adults, with family connectivity and emergency response.",
+      "stage": "Undisclosed",
+      "announcementDate": "2026-11-09",
+      "amount": 3000000,
+      "currency": "EUR",
+      "usdAmount": null,
+      "fundingType": "equity",
+      "fundingSource": {
+        "title": "Durcal closes EUR3M funding round for international expansion",
+        "url": "https://www.europapress.es/economia/noticia-durcal-cierra-ronda-financiacion-tres-millones-expandirse-internacionalmente-20261109144654.html"
+      },
+      "founders": [
+        {
+          "name": "Guillem Viladomat",
+          "role": "Founder",
+          "bio": "Created Alpify, an emergency-location app for outdoor activities, before developing the technology into older-adult telecare.",
+          "sourceUrl": "https://www.thetechdome.com/durcal-raises-3m/"
+        }
+      ],
+      "notes": "Europa Press reports company statement Nov9; no stage specified. Adrián Cheb Terrab is new investor and CFO, while Francesc Lucena is CEO. Neither is labeled founder. Existing shareholders listed in coverage are not assumed to have participated in this round. No unsupported USD conversion.",
+      "researchedAt": "2026-11-21"
+    }
+  ],
+  "gaps": [
+    "Retained17 profiles from the earlier sourced snapshot because announcement dates remain within Oct19-Nov15. Their detailed source and founder biographies were not all independently re-audited in this refresh; retainedFromResearchDate records that provenance.",
+    "Replaced expired Oct14 Qilimanjaro, Oct14 Rivero and Oct15 KA-EX with Durcal(Nov9), Light Frame(Nov10), Inverto Earth(Nov11).",
+    "Country totals are observed selected-cohort announcement totals, not comprehensive national markets; unknown coverage must not be rendered as zero.",
+    "Inverto Earth nearlyUSD2.4M includes equity and public innovation funding with no split; preserve mixed and amountQualifier nearly.",
+    "KandouAI225M Nov13 lead was rejected because its company-issued announcement dates the same round to Mar23,2026.",
+    "Spain newweek Durcal amount isEUR3M with no source-stated USD equivalent; require explicit FX policy or retain original currency.",
+    "Only current-period funding announcements counted; dates represent announcements rather than funding cash-disbursement dates.",
+    "Existing gaps remain: some founder profiles give only sourced roles; amount lower bounds and undisclosed investment sizes stay explicit."
+  ]
+}
