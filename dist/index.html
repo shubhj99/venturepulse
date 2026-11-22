@@ -1,2 +1,95 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="VenturePulse global venture intelligence workspace"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><title>VenturePulse · Global VC Intelligence</title><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head><body><div id="app"></div><dialog id="editor"><form id="startup-form"><div class="modal-head"><h2 id="modal-title">Add startup</h2><button type="button" id="close-modal" aria-label="Close dialog">✕</button></div><div id="fields" class="form-grid"></div><p id="form-error" role="alert"></p><button class="primary" type="submit">Save startup</button></form></dialog><div id="toast" role="status"></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="VenturePulse weekly funding research and deal evidence">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>VenturePulse · Research Desk</title>
+  <link rel="stylesheet" href="pilot.css">
+  <script type="module" src="pilot.js"></script>
+</head>
+<body>
+  <a class="skip" href="#ledger-title">Skip to deal ledger</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="./">VenturePulse</a>
+      <span class="edition">Research Desk</span>
+      <a class="sandbox" href="sandbox.html">Illustrative sandbox</a>
+    </div>
+  </header>
+  <main class="desk">
+    <section class="edition-head" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Weekly intelligence</p>
+        <h1 id="page-title">Funding Monitor</h1>
+        <p id="edition-period" class="period"></p>
+      </div>
+      <div class="edition-status">
+        <span>Sourced snapshot</span>
+        <p id="freshness"></p>
+      </div>
+    </section>
+    <div id="load-state" role="status">Loading the research snapshot…</div>
+    <div id="workspace" hidden>
+      <section aria-labelledby="macro-title" class="macro">
+        <div class="section-heading">
+          <h2 id="macro-title">Country monitor</h2>
+          <p id="macro-period"></p>
+        </div>
+        <div id="countries" class="country-strip"></div>
+        <p class="coverage-note">50 tracked companies across five countries. Weekly deal counts and coverage can change.</p>
+        <details id="historical">
+          <summary>Four-week funding history</summary>
+          <div id="history"></div>
+        </details>
+        <details>
+          <summary>Coverage and calculation methodology</summary>
+          <div id="methodology" class="methodology"></div>
+        </details>
+      </section>
+      <section aria-labelledby="ledger-title" class="ledger">
+        <div class="section-heading">
+          <h2 id="ledger-title" tabindex="-1">Deal ledger</h2>
+          <div class="ledger-actions">
+            <button id="watch-view" type="button" aria-pressed="false">Watchlist <span id="watch-count">0</span></button>
+            <details class="menu" id="export-menu">
+              <summary>Export</summary>
+              <div>
+                <button type="button" data-export="csv">Download filtered CSV</button>
+                <button type="button" data-export="json">Download filtered JSON</button>
+                <button type="button" data-export="watch">Download watchlist JSON</button>
+                <button type="button" id="import-button">Import watchlist JSON</button>
+              </div>
+            </details>
+            <input id="watch-import" type="file" accept=".json,application/json" hidden>
+          </div>
+        </div>
+        <div class="controls">
+          <label class="search">Search <span class="shortcut" aria-hidden="true">/</span>
+            <input id="search" type="search" maxlength="120" placeholder="Company, sector or founder" autocomplete="off">
+          </label>
+          <label>Financing<select id="financing"></select></label>
+          <label>Reporting week<select id="week"></select></label>
+          <details id="facets" class="menu facets">
+            <summary>More filters</summary>
+            <div id="facet-options"></div>
+          </details>
+          <label>Sort by<select id="sort"></select></label>
+        </div>
+        <div id="chips" class="chips"></div>
+        <p id="result-count" class="result-count" role="status"></p>
+        <div id="deal-ledger"></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="dossier" aria-labelledby="dossier-title">
+    <div class="drawer-header">
+      <span class="eyebrow">Deal dossier</span>
+      <button id="close-dossier" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div id="dossier-content"></div>
+  </dialog>
+  <p id="notice" class="notice" role="status"></p>
+</body>
+</html>

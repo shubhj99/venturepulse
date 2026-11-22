@@ -1,7 +1,7 @@
 export const researchCountries=['Australia','Netherlands','Spain','Sweden','Switzerland'];
 export const researchFlags={Australia:'🇦🇺',Netherlands:'🇳🇱',Spain:'🇪🇸',Sweden:'🇸🇪',Switzerland:'🇨🇭'};
 export const snapshotDate='2026-11-21';
-export const fx={date:'2026-11-06',source:'https://www.oenb.at/isawebstat/stabfrage/createReport?lang=EN&report=2.14.9',perEuro:{EUR:10000,USD:11165,AUD:16250,CHF:9143,SEK:110260}};
+export const fx={date:'2026-11-06',source:'https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/11/20261106.pdf',perEuro:{EUR:10000,USD:11165,AUD:16250,CHF:9143,SEK:110260}};
 const DAY=86400000;
 export function reportingWeeks(asOf=snapshotDate){const d=new Date(asOf+'T00:00:00Z');if(!Number.isFinite(d.getTime()))throw new Error('Invalid reporting date');const weekday=(d.getUTCDay()+6)%7;const currentMonday=d.getTime()-weekday*DAY;return Array.from({length:4},(_,i)=>({start:new Date(currentMonday-(4-i)*7*DAY).toISOString().slice(0,10),end:new Date(currentMonday-(3-i)*7*DAY-DAY).toISOString().slice(0,10)}));}
 export const weeks=reportingWeeks();
